@@ -7,7 +7,7 @@ import { useLang } from './i18n.js';
 // 2. FormSubmit (no key; the inbox owner clicks its activation email once)
 // If both fail, the customer can send the same request from their own email app.
 const ORDER_INBOX = 'yetnora1@gmail.com';
-const WEB3FORMS_KEY = '';
+const WEB3FORMS_KEY = '21bf7315-7429-41f4-be7e-b43d25049844'; // public by design: it only lets this site send to the inbox
 const FORMSUBMIT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
 
 async function post(url, body) {
