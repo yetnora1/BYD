@@ -1,0 +1,84 @@
+<!-- EmailJS template for BYD Showroom order requests. Paste into EmailJS: Email Templates > your template > Content > Code editor. -->
+<div style="margin:0;padding:24px 12px;background:#eef1f3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#15232e;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:18px;overflow:hidden;border-collapse:separate;">
+    <tr>
+      <td style="background:#15232e;padding:22px 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr>
+            <td style="color:#ffffff;font-size:13px;letter-spacing:4px;font-weight:600;">BYD SHOWROOM</td>
+            <td align="right" style="color:#9fb3c2;font-size:13px;">{{submitted_at}}</td>
+          </tr>
+        </table>
+        <div style="color:#ffffff;font-size:24px;font-weight:600;margin-top:14px;">New order request</div>
+        <div style="color:#9fb3c2;font-size:14px;margin-top:4px;">Reference <span style="color:#ffffff;font-weight:600;">{{reference}}</span></div>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f2f2f2;padding:8px 28px 0;text-align:center;">
+        <img src="{{photo_url}}" alt="BYD {{model}} in {{paint}}" width="420" style="display:block;margin:0 auto;width:100%;max-width:420px;height:auto;border:0;">
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f2f2f2;padding:6px 28px 22px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr>
+            <td style="font-size:22px;font-weight:700;letter-spacing:1px;">BYD {{model}}</td>
+            <td align="right" style="font-size:22px;font-weight:700;">{{price_usd}}</td>
+          </tr>
+          <tr>
+            <td style="font-size:14px;color:#55626b;padding-top:2px;">{{version}}, {{paint}}</td>
+            <td align="right" style="font-size:13px;color:#55626b;padding-top:2px;">UK price {{price_gbp}}</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr><td style="padding:24px 28px 6px;font-size:12px;font-weight:700;letter-spacing:2px;color:#55626b;">THE CAR</td></tr>
+    <tr>
+      <td style="padding:0 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:15px;">
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;width:42%;">Model</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">BYD {{model}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Version</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{version}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Paint</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{paint}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Interior</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{interior}}</td></tr>
+          <tr><td style="padding:11px 0;color:#55626b;">Indicative price</td><td style="padding:11px 0;font-weight:600;">{{price_usd}} <span style="color:#55626b;font-weight:400;">(BYD UK {{price_gbp}})</span></td></tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr><td style="padding:26px 28px 6px;font-size:12px;font-weight:700;letter-spacing:2px;color:#55626b;">THE CUSTOMER</td></tr>
+    <tr>
+      <td style="padding:0 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:15px;">
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;width:42%;">Name</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{name}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Phone</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;"><a href="tel:{{phone_link}}" style="color:#15232e;text-decoration:none;">{{phone}}</a></td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Email</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{email}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">City and country</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{city}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Contact by</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{contact}}</td></tr>
+          <tr><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;color:#55626b;">Payment preference</td><td style="padding:11px 0;border-bottom:1px solid #e6e9ea;font-weight:600;">{{payment}}</td></tr>
+          <tr><td style="padding:11px 0;color:#55626b;vertical-align:top;">Notes</td><td style="padding:11px 0;font-weight:600;">{{notes}}</td></tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:24px 28px 8px;">
+        <table role="presentation" cellpadding="0" cellspacing="0">
+          <tr>
+            <td style="background:#15232e;border-radius:999px;"><a href="tel:{{phone_link}}" style="display:inline-block;padding:12px 22px;color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;">Call</a></td>
+            <td style="width:8px;"></td>
+            <td style="background:#1f7a55;border-radius:999px;"><a href="https://wa.me/{{whatsapp}}" style="display:inline-block;padding:12px 22px;color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;">WhatsApp</a></td>
+            <td style="width:8px;"></td>
+            <td style="background:#eef1f3;border-radius:999px;"><a href="mailto:{{reply_to}}?subject=Your%20BYD%20order%20{{reference}}" style="display:inline-block;padding:12px 22px;color:#15232e;font-size:15px;font-weight:600;text-decoration:none;">Reply</a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:18px 28px 26px;font-size:12px;color:#7a868e;line-height:1.6;">
+        Sent from the order form on yetnora1.github.io/BYD. The customer used the site in {{language}}.
+        The price is indicative, converted from the BYD UK price; confirm the final price with the customer.
+      </td>
+    </tr>
+  </table>
+</div>

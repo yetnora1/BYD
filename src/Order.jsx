@@ -3,12 +3,23 @@ import { Check, X } from 'lucide-react';
 import { useLang } from './i18n.js';
 
 // Order requests are emailed to the seller. Delivery tries each free service in turn:
-// 1. Web3Forms, once its access key is set (get one at web3forms.com with the inbox address)
-// 2. FormSubmit (no key; the inbox owner clicks its activation email once)
-// If both fail, the customer can send the same request from their own email app.
+// 1. EmailJS: sends from the seller's own Gmail, so it lands in the inbox, using the designed
+//    template in email/order-template.html (fill EMAILJS from the EmailJS dashboard)
+// 2. Web3Forms (plain list email)   3. FormSubmit (basic table email)
+// If all fail, the customer can send the same request from their own email app.
 const ORDER_INBOX = 'yetnora1@gmail.com';
 const WEB3FORMS_KEY = '21bf7315-7429-41f4-be7e-b43d25049844'; // public by design: it only lets this site send to the inbox
 const FORMSUBMIT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
+const EMAILJS = { service: '', template: '', publicKey: '' }; // public by design, like the Web3Forms key
+
+async function sendEmailJS(params) {
+  const res = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ service_id: EMAILJS.service, template_id: EMAILJS.template, user_id: EMAILJS.publicKey, template_params: params }),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 120)}`);
+}
 
 async function post(url, body) {
   const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) });
@@ -17,8 +28,9 @@ async function post(url, body) {
 }
 
 // Returns a log of every attempt; open the site with ?debug to see it on the confirmation screen.
-async function deliver(details, subject, replyto) {
+async function deliver(details, subject, replyto, params) {
   const routes = [];
+  if (EMAILJS.service && EMAILJS.template && EMAILJS.publicKey) routes.push(['EmailJS', () => sendEmailJS(params)]);
   if (WEB3FORMS_KEY) routes.push(['Web3Forms', () => post('https://api.web3forms.com/submit', { access_key: WEB3FORMS_KEY, subject, from_name: 'BYD Showroom orders', replyto, botcheck: false, ...details })]);
   routes.push(['FormSubmit', () => post(FORMSUBMIT, { ...details, _subject: subject, _template: 'table', _replyto: replyto, _honey: '' })]);
   const log = [];
@@ -91,6 +103,21 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     'Customer language': lang === 'am' ? 'Amharic' : 'English',
   });
 
+  // Values for the EmailJS template (email/order-template.html)
+  const templateParams = (id) => {
+    const dial = fields.phone.trim().replace(/[^\d+]/g, '');
+    return {
+      reference: id, model: model.name, version: trim.name,
+      paint: `${color.name}${color.premium ? ` (+${usd(color.premium)})` : ''}`, interior: interior?.name ?? '-',
+      price_usd: usd(total), price_gbp: pounds(total),
+      name: fields.name.trim(), phone: fields.phone.trim(), phone_link: dial, whatsapp: dial.replace(/^\+/, ''),
+      email: fields.email.trim() || '-', reply_to: fields.email.trim() || ORDER_INBOX, city: fields.city.trim(),
+      contact: UI_EN.contacts[fields.contact], payment: UI_EN.payments[fields.payment], notes: fields.notes.trim() || '-',
+      language: lang === 'am' ? 'Amharic' : 'English', photo_url: new URL(photo, location.href).href,
+      submitted_at: new Date().toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }),
+    };
+  };
+
   const mailto = (id) => {
     const body = Object.entries(order(id)).map(([k, v]) => `${k}: ${v}`).join('\n');
     return `mailto:${ORDER_INBOX}?subject=${encodeURIComponent(`Order request ${id}: BYD ${model.name}`)}&body=${encodeURIComponent(body)}`;
@@ -107,7 +134,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     setRef(id);
     setState('sending');
     try {
-      setLog(await deliver(order(id), `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, fields.email.trim() || undefined));
+      setLog(await deliver(order(id), `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, fields.email.trim() || undefined, templateParams(id)));
       setState('sent');
       setFields(EMPTY);
     } catch (e) {
