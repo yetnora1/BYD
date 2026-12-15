@@ -62,7 +62,7 @@ function check(f, o) {
   return errors;
 }
 
-export default function Order({ open, onClose, model, trim, color, interior, total, usd, pounds, photo }) {
+export default function Order({ open, onClose, model, trim, color, interior, total, usd, birr, pounds, photo }) {
   const { t, tx, lang } = useLang();
   const o = t.order;
   const dialog = useRef(null), form = useRef(null);
@@ -92,7 +92,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     Version: trim.name,
     Paint: `${color.name}${color.premium ? ` (+${pounds(color.premium)} in the UK)` : ''}`,
     Interior: interior?.name ?? '-',
-    'Indicative price': `${usd(total)} (BYD UK price ${pounds(total)})`,
+    'Indicative price': `${usd(total)} / ${birr(total)} (BYD UK price ${pounds(total)})`,
     Name: fields.name.trim(),
     Phone: fields.phone.trim(),
     Email: fields.email.trim() || '-',
@@ -109,7 +109,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     return {
       reference: id, model: model.name, version: trim.name,
       paint: `${color.name}${color.premium ? ` (+${usd(color.premium)})` : ''}`, interior: interior?.name ?? '-',
-      price_usd: usd(total), price_gbp: pounds(total),
+      price_usd: usd(total), price_etb: birr(total), price_gbp: pounds(total),
       name: fields.name.trim(), phone: fields.phone.trim(), phone_link: dial, whatsapp: dial.replace(/^\+/, ''),
       email: fields.email.trim() || '-', reply_to: fields.email.trim() || ORDER_INBOX, city: fields.city.trim(),
       contact: UI_EN.contacts[fields.contact], payment: UI_EN.payments[fields.payment], notes: fields.notes.trim() || '-',
@@ -161,6 +161,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
             {interior && <div><dt>{o.interior}</dt><dd>{tx(interior.name)}</dd></div>}
           </dl>
           <p className="order-price"><span>{o.price}</span>{usd(total)}</p>
+          <p className="order-birr">{birr(total)}</p>
           <p className="order-note">{o.priceNote(pounds(total))}</p>
         </aside>
 

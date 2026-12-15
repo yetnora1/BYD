@@ -45,6 +45,7 @@ a { color: inherit; }
 .rail-plate { display: block; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--studio); overflow: hidden; margin-bottom: 6px; }
 .rail-plate img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); }
 .rail-name { font-size: 14px; font-weight: 600; line-height: 1.25; }
+.rail-birr { font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; opacity: 0.85; }
 .rail-price { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 
 /* Showroom: background is the chosen paint */
@@ -95,6 +96,8 @@ a { color: inherit; }
 .versions { display: grid; gap: 6px; }
 .version { display: flex; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 0; border-radius: 14px; background: var(--veil); color: var(--on); cursor: pointer; text-align: left; font-variant-numeric: tabular-nums; transition: box-shadow 0.2s, background-color 0.2s; }
 .version span:first-child { font-weight: 500; }
+.version-price { display: grid; justify-items: end; gap: 1px; }
+.version-price small { font-size: 12px; color: var(--on-soft); font-weight: 400; }
 .version[aria-checked='true'] { box-shadow: inset 0 0 0 2px var(--on); }
 .swatches { display: flex; flex-wrap: wrap; gap: 10px; }
 .swatch { padding: 3px; border: 0; border-radius: 50%; background: none; cursor: pointer; box-shadow: inset 0 0 0 1.5px transparent; transition: box-shadow 0.2s; }
@@ -103,6 +106,7 @@ a { color: inherit; }
 .total { padding-top: 18px; border-top: 1px solid var(--rule); }
 .total p { margin: 0; }
 .total-price { font: 400 clamp(26px, 2.4vw, 34px)/1.3 var(--wide); letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.total-birr { margin-top: -2px !important; font: 400 clamp(16px, 1.4vw, 19px)/1.3 var(--wide); letter-spacing: 0.03em; color: var(--on-soft); font-variant-numeric: tabular-nums; }
 .fine { font-size: 13px; color: var(--on-soft); }
 
 /* Order */
@@ -126,6 +130,7 @@ dialog.order::backdrop { background: rgba(10, 16, 20, 0.55); backdrop-filter: bl
 .order-summary dd { margin: 0; font-weight: 500; text-align: right; }
 .order-price { margin: 20px 0 4px; font: 400 26px/1.2 var(--wide); font-variant-numeric: tabular-nums; }
 .order-price span { display: block; margin-bottom: 4px; font: 500 13px/1 var(--text); color: var(--ink-soft); }
+.order-birr { margin: 0 0 6px; font: 400 16px/1.3 var(--wide); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .order-note { margin: 0; font-size: 13px; color: var(--ink-soft); }
 .order-main { padding: 32px 36px 36px; }
 .order-main h2 { margin: 0 40px 8px 0; font: 400 clamp(20px, 2vw, 26px)/1.25 var(--wide); letter-spacing: 0.06em; }
@@ -181,6 +186,7 @@ dialog.order::backdrop { background: rgba(10, 16, 20, 0.55); backdrop-filter: bl
 .plate-brand { font: 400 13px/1 var(--wide); letter-spacing: 0.6em; color: var(--on-soft); }
 .plate-name { margin-top: 10px !important; font: 400 clamp(30px, 4.4vw, 64px)/1.05 var(--wide); letter-spacing: 0.12em; text-wrap: balance; }
 .plate-price { margin-top: 18px !important; font: 400 clamp(22px, 2.4vw, 32px)/1.2 var(--wide); font-variant-numeric: tabular-nums; }
+.plate-birr { margin-top: 4px !important; font: 400 clamp(16px, 1.6vw, 21px)/1.2 var(--wide); color: var(--on-soft); font-variant-numeric: tabular-nums; }
 .plate-sub { margin-top: 6px !important; font-size: 14px; color: var(--on-soft); font-variant-numeric: tabular-nums; }
 .plate-price span { display: block; margin-bottom: 4px; font: 500 14px/1 var(--text); color: var(--on-soft); }
 .specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; margin: 0; align-content: start; }

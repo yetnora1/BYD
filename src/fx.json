@@ -3,5 +3,8 @@
  "to": "USD",
  "rate": 1.2873,
  "date": "2026-12-14",
- "source": "European Central Bank reference rate"
+ "source": "European Central Bank reference rate",
+ "etb": 216.81,
+ "etbDate": "15 Dec 2026",
+ "etbSource": "ExchangeRate-API"
 }

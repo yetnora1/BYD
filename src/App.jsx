@@ -14,6 +14,7 @@ const CabinViewer = lazy(() => import('./CabinViewer.jsx'));
 // BYD doesn't sell cars in the US: dollar prices are BYD UK's prices converted at the ECB rate (scripts/fx_rate.py)
 const pounds = (n) => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 }).format(n);
 const dollars = (gbp) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(Math.round((gbp * fx.rate) / 10) * 10);
+const birrAmount = (gbp) => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(Math.round((gbp * fx.etb) / 1000) * 1000);
 const longDate = (iso, locale) => new Date(iso).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' });
 const LANGS = [['en', 'English'], ['am', 'አማርኛ']];
 const startLang = () => { try { return localStorage.getItem('byd-lang') || (navigator.language?.startsWith('am') ? 'am' : 'en'); } catch { return 'en'; } };
@@ -51,6 +52,7 @@ export default function App() {
   const [lang, setLang] = useState(startLang);
   const t = UI[lang], tx = translator(lang);
   const usd = (gbp) => (gbp == null ? t.priceOnRequest : dollars(gbp));
+  const birr = (gbp) => (gbp == null ? '' : t.etb(birrAmount(gbp)));
   const fxDate = longDate(fx.date, t.locale);
   const [filter, setFilter] = useState('all');
   const [modelId, setModelId] = useState(models.some((m) => m.id === 'sealion-7') ? 'sealion-7' : models[0].id);
@@ -134,6 +136,7 @@ export default function App() {
             <span className="rail-plate"><img src={m.trims[0].colors[0].views[0]} alt="" loading="lazy" /></span>
             <span className="rail-name">{m.name}</span>
             <span className="rail-price">{t.from(usd(m.priceFrom))}</span>
+            <span className="rail-birr">{birr(m.priceFrom)}</span>
           </button>
         ))}
       </nav>
@@ -189,14 +192,14 @@ export default function App() {
               <div className="versions" role="radiogroup" aria-label={t.version}>
                 {model.trims.map((t, i) => (
                   <button key={t.name} type="button" role="radio" aria-checked={t === trim} className="version" onClick={() => setTrimIdx(i)}>
-                    <span>{t.name}</span><span>{usd(t.price)}</span>
+                    <span>{t.name}</span><span className="version-price">{usd(t.price)}<small>{birr(t.price)}</small></span>
                   </button>
                 ))}
               </div>
             </fieldset>
 
             <fieldset className="group">
-              <legend>{t.paint} <span className="picked">{tx(color.name)}{color.premium ? `, +${usd(color.premium)}` : `, ${t.included}`}</span></legend>
+              <legend>{t.paint} <span className="picked">{tx(color.name)}{color.premium ? `, +${usd(color.premium)} (+${birr(color.premium)})` : `, ${t.included}`}</span></legend>
               <div className="swatches" role="radiogroup" aria-label={t.paint}>
                 {trim.colors.map((c) => (
                   <Swatch key={c.name} image={c.swatch} hex={c.hex} label={tx(c.name)} sub={c.premium ? `+${usd(c.premium)}` : t.included} selected={c === color} onSelect={() => setColorName(c.name)} />
@@ -219,7 +222,8 @@ export default function App() {
             <div className="total">
               <p>{t.yours(model.name)}</p>
               <p className="total-price">{usd(total)}</p>
-              <p className="fine">{t.converted(pounds(total), fx.rate, fxDate)}</p>
+              <p className="total-birr">{birr(total)}</p>
+              <p className="fine">{t.converted(pounds(total), fx.rate, fx.etb, fxDate)}</p>
             </div>
             <button type="button" className="order-cta" onClick={() => setOrdering(true)}>{t.order.cta}</button>
           </aside>
@@ -230,6 +234,7 @@ export default function App() {
             <p className="plate-brand">BYD</p>
             <p className="plate-name">{model.name}</p>
             <p className="plate-price"><span>{t.plateFrom}</span> {usd(model.priceFrom)}</p>
+            <p className="plate-birr">{birr(model.priceFrom)}</p>
             <p className="plate-sub">{t.plateUk(pounds(model.priceFrom))}</p>
           </div>
           <dl className="specs">
@@ -252,7 +257,7 @@ export default function App() {
       <Films model={model} />
 
       <Order open={ordering} onClose={() => setOrdering(false)} model={model} trim={trim} color={color} interior={interior}
-        total={total} usd={usd} pounds={pounds} photo={color.views[0]} />
+        total={total} usd={usd} birr={birr} pounds={pounds} photo={color.views[0]} />
 
       {model.details.length > 0 && (
         <section className="inside" aria-labelledby="inside-title">
