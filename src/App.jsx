@@ -24,20 +24,6 @@ const FILTERS = ['all', 'electric', 'hybrid'];
 const zoneOf = (src) => zones[src.replace(/^.*?\/cars\//, '').replace(/\.webp$/, '')] ?? 3;
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Paint colour drives the whole showroom; keep text readable on any paint.
-const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-const luminance = (hex) => {
-  const [r, g, b] = rgb(hex).map((c) => c / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
-};
-const mix = (hex, to, t) => '#' + rgb(hex).map((c) => Math.round(c + (to - c) * t).toString(16).padStart(2, '0')).join('');
-function paintTheme(hex = '#8a9196') {
-  const L = luminance(hex);
-  const field = L > 0.12 && L <= 0.2 ? mix(hex, 0, 0.2) : L > 0.2 && L < 0.32 ? mix(hex, 255, 0.22) : hex;
-  return luminance(field) > 0.2 ? { '--paint': field, '--on': '#15232E', '--on-soft': 'rgba(21,35,46,.68)', '--veil': 'rgba(255,255,255,.34)', '--rule': 'rgba(21,35,46,.16)' }
-    : { '--paint': field, '--on': '#F6F7F7', '--on-soft': 'rgba(246,247,247,.72)', '--veil': 'rgba(255,255,255,.1)', '--rule': 'rgba(246,247,247,.2)' };
-}
-
 function Swatch({ image, hex, label, selected, onSelect, sub }) {
   return (
     <button type="button" role="radio" aria-checked={selected} className="swatch" onClick={onSelect} title={label}>
@@ -141,7 +127,7 @@ export default function App() {
         ))}
       </nav>
 
-      <main id="showroom" ref={showroom} className="showroom" style={paintTheme(color.hex)}>
+      <main id="showroom" ref={showroom} className="showroom">
         <div className="showroom-grid">
           <section className="stage-wrap" aria-label={t.photos(model.name)}>
             <div className={`stage ${mode}`} tabIndex={0} aria-roledescription="turntable"

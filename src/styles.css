@@ -1,4 +1,4 @@
-/* BYD Showroom: real photos in a #F2F2F2 lightbox, the showroom washes into the chosen paint. */
+/* BYD Showroom: real photos in a #F2F2F2 lightbox; picking a paint swaps the car photo, not the page. */
 :root {
   --concrete: #e6e9ea;
   --studio: #f2f2f2;
@@ -48,8 +48,11 @@ a { color: inherit; }
 .rail-birr { font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; opacity: 0.85; }
 .rail-price { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 
-/* Showroom: background is the chosen paint */
-.showroom { background: var(--paint); color: var(--on); padding: clamp(16px, 3vw, 40px) clamp(16px, 4vw, 48px) clamp(28px, 4vw, 56px); transition: background-color 0.7s var(--ease), color 0.4s; scroll-margin-top: 0; }
+/* Showroom: a fixed white room; only the car photo changes with the chosen paint */
+.showroom {
+  --paint: #fff; --on: var(--ink); --on-soft: rgba(21, 35, 46, 0.68); --veil: #eef0f1; --rule: rgba(21, 35, 46, 0.12);
+  background: var(--paint); color: var(--on); padding: clamp(16px, 3vw, 40px) clamp(16px, 4vw, 48px) clamp(28px, 4vw, 56px); scroll-margin-top: 0;
+}
 .showroom-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(20px, 3vw, 44px); align-items: start; }
 
 .stage { --zoom: 1.12; position: relative; aspect-ratio: 16 / 9.4; border-radius: 28px; background: var(--studio); overflow: hidden; cursor: grab; touch-action: pan-y; user-select: none; color: var(--ink); }
