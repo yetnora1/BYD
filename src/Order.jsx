@@ -1,0 +1,206 @@
+import { useEffect, useRef, useState } from 'react';
+import { Check, X } from 'lucide-react';
+import { useLang } from './i18n.js';
+
+// Order requests are emailed to the seller through FormSubmit (free, no account; activated once by email).
+const ORDER_INBOX = 'yetnora1@gmail.com';
+const ENDPOINT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
+const CONTACTS = ['phone', 'whatsapp', 'telegram', 'email'];
+const PAYMENTS = ['cash', 'transfer', 'finance'];
+const EMPTY = { name: '', phone: '', email: '', city: '', contact: 'phone', payment: 'cash', notes: '', consent: false, website: '' };
+
+const reference = () => {
+  const d = new Date();
+  const ymd = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  return `BYD-${ymd}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+};
+
+function check(f, o) {
+  const errors = {};
+  if (f.name.trim().length < 2) errors.name = o.required;
+  if (f.phone.replace(/\D/g, '').length < 9) errors.phone = o.invalidPhone;
+  if (f.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.trim())) errors.email = o.invalidEmail;
+  if (f.city.trim().length < 2) errors.city = o.required;
+  if (!f.consent) errors.consent = o.consentNeeded;
+  return errors;
+}
+
+export default function Order({ open, onClose, model, trim, color, interior, total, usd, pounds, photo }) {
+  const { t, tx, lang } = useLang();
+  const o = t.order;
+  const dialog = useRef(null), form = useRef(null);
+  const [fields, setFields] = useState(EMPTY);
+  const [errors, setErrors] = useState({});
+  const [state, setState] = useState('form'); // form | sending | sent | failed
+  const [ref, setRef] = useState('');
+
+  useEffect(() => {
+    const d = dialog.current;
+    if (!d) return;
+    if (open && !d.open) { setState('form'); setErrors({}); d.showModal(); }
+    if (!open && d.open) d.close();
+  }, [open]);
+
+  const set = (k) => (e) => {
+    const v = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
+    setFields((f) => ({ ...f, [k]: v }));
+    if (errors[k]) setErrors((x) => ({ ...x, [k]: undefined }));
+  };
+
+  // What the seller receives, always in English so every order reads the same
+  const order = (id) => ({
+    Reference: id,
+    Model: `BYD ${model.name}`,
+    Version: trim.name,
+    Paint: `${color.name}${color.premium ? ` (+${pounds(color.premium)} in the UK)` : ''}`,
+    Interior: interior?.name ?? '-',
+    'Indicative price': `${usd(total)} (BYD UK price ${pounds(total)})`,
+    Name: fields.name.trim(),
+    Phone: fields.phone.trim(),
+    Email: fields.email.trim() || '-',
+    'City and country': fields.city.trim(),
+    'Contact by': UI_EN.contacts[fields.contact],
+    'Payment preference': UI_EN.payments[fields.payment],
+    Notes: fields.notes.trim() || '-',
+    'Customer language': lang === 'am' ? 'Amharic' : 'English',
+  });
+
+  const mailto = (id) => {
+    const body = Object.entries(order(id)).map(([k, v]) => `${k}: ${v}`).join('\n');
+    return `mailto:${ORDER_INBOX}?subject=${encodeURIComponent(`Order request ${id}: BYD ${model.name}`)}&body=${encodeURIComponent(body)}`;
+  };
+
+  const submit = async (e) => {
+    e.preventDefault();
+    if (fields.website) return; // a bot filled the hidden field
+    const found = check(fields, o);
+    setErrors(found);
+    const first = Object.keys(found)[0];
+    if (first) { form.current?.querySelector(`[name="${first}"]`)?.focus(); return; }
+    const id = ref && state === 'failed' ? ref : reference();
+    setRef(id);
+    setState('sending');
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ ...order(id), _subject: `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, _template: 'table', _replyto: fields.email.trim() || undefined, _honey: '' }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || `HTTP ${res.status}`);
+      setState('sent');
+      setFields(EMPTY);
+    } catch {
+      setState('failed');
+    }
+  };
+
+  const err = (k) => errors[k] && <span className="field-error" id={`${k}-error`}>{errors[k]}</span>;
+  const aria = (k) => ({ 'aria-invalid': errors[k] ? true : undefined, 'aria-describedby': errors[k] ? `${k}-error` : undefined });
+
+  return (
+    <dialog ref={dialog} className="order" aria-labelledby="order-title" onClose={onClose}
+      onClick={(e) => { if (e.target === dialog.current) onClose(); }}>
+      <div className="order-sheet">
+        <button type="button" className="order-close" aria-label={o.close} onClick={onClose}><X size={20} /></button>
+
+        <aside className="order-summary" aria-label={o.summary}>
+          <img src={photo} alt="" />
+          <p className="order-model">{model.name}</p>
+          <dl>
+            <div><dt>{o.version}</dt><dd>{trim.name}</dd></div>
+            <div><dt>{o.paint}</dt><dd>{tx(color.name)}{color.premium ? `, +${usd(color.premium)}` : ''}</dd></div>
+            {interior && <div><dt>{o.interior}</dt><dd>{tx(interior.name)}</dd></div>}
+          </dl>
+          <p className="order-price"><span>{o.price}</span>{usd(total)}</p>
+          <p className="order-note">{o.priceNote(pounds(total))}</p>
+        </aside>
+
+        <div className="order-main">
+          {state === 'sent' ? (
+            <div className="order-result" role="status">
+              <span className="order-tick"><Check size={28} /></span>
+              <h2 id="order-title">{o.successTitle}</h2>
+              <p>{o.success(ref)}</p>
+              <button type="button" className="order-submit" onClick={onClose}>{o.done}</button>
+            </div>
+          ) : state === 'failed' ? (
+            <div className="order-result" role="alert">
+              <h2 id="order-title">{o.errorTitle}</h2>
+              <p>{o.error}</p>
+              <div className="order-actions">
+                <button type="button" className="order-submit" onClick={() => setState('form')}>{o.retry}</button>
+                <a className="order-secondary" href={mailto(ref)}>{o.emailInstead}</a>
+              </div>
+            </div>
+          ) : (
+            <form ref={form} noValidate onSubmit={submit}>
+              <h2 id="order-title">{o.title(model.name)}</h2>
+              <p className="order-intro">{o.intro}</p>
+
+              <label className="field">
+                <span>{o.name}</span>
+                <input name="name" autoComplete="name" value={fields.name} onChange={set('name')} {...aria('name')} />
+                {err('name')}
+              </label>
+              <div className="field-row">
+                <label className="field">
+                  <span>{o.phone}</span>
+                  <input name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="+251 91 123 4567" value={fields.phone} onChange={set('phone')} {...aria('phone')} />
+                  {err('phone')}
+                </label>
+                <label className="field">
+                  <span>{o.email} <small>{o.optional}</small></span>
+                  <input name="email" type="email" inputMode="email" autoComplete="email" value={fields.email} onChange={set('email')} {...aria('email')} />
+                  {err('email')}
+                </label>
+              </div>
+              <label className="field">
+                <span>{o.city}</span>
+                <input name="city" autoComplete="address-level2" placeholder={o.cityHint} value={fields.city} onChange={set('city')} {...aria('city')} />
+                {err('city')}
+              </label>
+
+              <fieldset className="choice">
+                <legend>{o.contact}</legend>
+                <div className="chips">
+                  {CONTACTS.map((c) => (
+                    <label key={c} className="chip"><input type="radio" name="contact" value={c} checked={fields.contact === c} onChange={set('contact')} /><span>{o.contacts[c]}</span></label>
+                  ))}
+                </div>
+              </fieldset>
+              <fieldset className="choice">
+                <legend>{o.payment}</legend>
+                <div className="chips">
+                  {PAYMENTS.map((p) => (
+                    <label key={p} className="chip"><input type="radio" name="payment" value={p} checked={fields.payment === p} onChange={set('payment')} /><span>{o.payments[p]}</span></label>
+                  ))}
+                </div>
+              </fieldset>
+
+              <label className="field">
+                <span>{o.notes} <small>{o.optional}</small></span>
+                <textarea name="notes" rows={3} placeholder={o.notesHint} value={fields.notes} onChange={set('notes')} />
+              </label>
+              <label className="hp" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" value={fields.website} onChange={set('website')} /></label>
+
+              <label className="consent">
+                <input name="consent" type="checkbox" checked={fields.consent} onChange={set('consent')} {...aria('consent')} />
+                <span>{o.consent}</span>
+              </label>
+              {err('consent')}
+
+              <button type="submit" className="order-submit" disabled={state === 'sending'}>{state === 'sending' ? o.sending : o.submit}</button>
+            </form>
+          )}
+        </div>
+      </div>
+    </dialog>
+  );
+}
+
+// The seller's email is always in English
+const UI_EN = {
+  contacts: { phone: 'Phone call', whatsapp: 'WhatsApp', telegram: 'Telegram', email: 'Email' },
+  payments: { cash: 'Cash', transfer: 'Bank transfer', finance: 'Financing' },
+};

@@ -4,6 +4,7 @@ import rawCatalog from './catalog.json';
 import { withBase } from './assets.js';
 import zones from './cabinZones.json';
 import Films from './Films.jsx';
+import Order from './Order.jsx';
 import fx from './fx.json';
 import { LangContext, UI, translator } from './i18n.js';
 
@@ -62,6 +63,7 @@ export default function App() {
   const [cabinGo, setCabinGo] = useState({ i: 0, n: 0 }); // explicit jumps: dots, arrows, keys
   const goStop = (i) => setCabinGo((g) => ({ i, n: g.n + 1 }));
   const [turned, setTurned] = useState(false);
+  const [ordering, setOrdering] = useState(false);
   const drag = useRef(null);
   const showroom = useRef(null);
 
@@ -219,6 +221,7 @@ export default function App() {
               <p className="total-price">{usd(total)}</p>
               <p className="fine">{t.converted(pounds(total), fx.rate, fxDate)}</p>
             </div>
+            <button type="button" className="order-cta" onClick={() => setOrdering(true)}>{t.order.cta}</button>
           </aside>
         </div>
 
@@ -247,6 +250,9 @@ export default function App() {
       </main>
 
       <Films model={model} />
+
+      <Order open={ordering} onClose={() => setOrdering(false)} model={model} trim={trim} color={color} interior={interior}
+        total={total} usd={usd} pounds={pounds} photo={color.views[0]} />
 
       {model.details.length > 0 && (
         <section className="inside" aria-labelledby="inside-title">
