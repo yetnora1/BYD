@@ -6,3 +6,9 @@ dist/
 photo_*.jpg
 # temporary downloads from scripts/films.py
 *.src.mp4
+
+# marketing video: recordings, render output and its own dependencies
+video/public/clips/
+video/public/sfx/
+video/out/
+video/node_modules/
