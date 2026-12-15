@@ -2,9 +2,29 @@ import { useEffect, useRef, useState } from 'react';
 import { Check, X } from 'lucide-react';
 import { useLang } from './i18n.js';
 
-// Order requests are emailed to the seller through FormSubmit (free, no account; activated once by email).
+// Order requests are emailed to the seller. Delivery tries each free service in turn:
+// 1. Web3Forms, once its access key is set (get one at web3forms.com with the inbox address)
+// 2. FormSubmit (no key; the inbox owner clicks its activation email once)
+// If both fail, the customer can send the same request from their own email app.
 const ORDER_INBOX = 'yetnora1@gmail.com';
-const ENDPOINT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
+const WEB3FORMS_KEY = '';
+const FORMSUBMIT = `https://formsubmit.co/ajax/${ORDER_INBOX}`;
+
+async function post(url, body) {
+  const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || `HTTP ${res.status}`);
+}
+
+async function deliver(details, subject, replyto) {
+  const routes = [];
+  if (WEB3FORMS_KEY) routes.push(() => post('https://api.web3forms.com/submit', { access_key: WEB3FORMS_KEY, subject, from_name: 'BYD Showroom orders', replyto, botcheck: false, ...details }));
+  routes.push(() => post(FORMSUBMIT, { ...details, _subject: subject, _template: 'table', _replyto: replyto, _honey: '' }));
+  for (const send of routes) {
+    try { await send(); return; } catch { /* try the next service */ }
+  }
+  throw new Error('No delivery service accepted the order');
+}
 const CONTACTS = ['phone', 'whatsapp', 'telegram', 'email'];
 const PAYMENTS = ['cash', 'transfer', 'finance'];
 const EMPTY = { name: '', phone: '', email: '', city: '', contact: 'phone', payment: 'cash', notes: '', consent: false, website: '' };
@@ -81,13 +101,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     setRef(id);
     setState('sending');
     try {
-      const res = await fetch(ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...order(id), _subject: `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, _template: 'table', _replyto: fields.email.trim() || undefined, _honey: '' }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || `HTTP ${res.status}`);
+      await deliver(order(id), `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, fields.email.trim() || undefined);
       setState('sent');
       setFields(EMPTY);
     } catch {
