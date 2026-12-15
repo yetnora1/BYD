@@ -15,7 +15,6 @@ const CabinViewer = lazy(() => import('./CabinViewer.jsx'));
 const pounds = (n) => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 }).format(n);
 const dollars = (gbp) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(Math.round((gbp * fx.rate) / 10) * 10);
 const birrAmount = (gbp) => new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(Math.round((gbp * fx.etb) / 1000) * 1000);
-const longDate = (iso, locale) => new Date(iso).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric' });
 const LANGS = [['en', 'English'], ['am', 'አማርኛ']];
 const startLang = () => { try { return localStorage.getItem('byd-lang') || (navigator.language?.startsWith('am') ? 'am' : 'en'); } catch { return 'en'; } };
 const RING = ['Front', 'Front ¾', 'Side', 'Rear']; // walking around the car
@@ -39,7 +38,6 @@ export default function App() {
   const t = UI[lang], tx = translator(lang);
   const usd = (gbp) => (gbp == null ? t.priceOnRequest : dollars(gbp));
   const birr = (gbp) => (gbp == null ? '' : t.etb(birrAmount(gbp)));
-  const fxDate = longDate(fx.date, t.locale);
   const [filter, setFilter] = useState('all');
   const [modelId, setModelId] = useState(models.some((m) => m.id === 'sealion-7') ? 'sealion-7' : models[0].id);
   const [trimIdx, setTrimIdx] = useState(0);
@@ -209,7 +207,6 @@ export default function App() {
               <p>{t.yours(model.name)}</p>
               <p className="total-price">{usd(total)}</p>
               <p className="total-birr">{birr(total)}</p>
-              <p className="fine">{t.converted(pounds(total), fx.rate, fx.etb, fxDate)}</p>
             </div>
             <button type="button" className="order-cta" onClick={() => setOrdering(true)}>{t.order.cta}</button>
           </aside>
