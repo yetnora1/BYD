@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, interpolate, staticFile, useVideoConfig } from "remotion";
 import { springTiming, TransitionSeries } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 import { slide } from "@remotion/transitions/slide";
@@ -16,13 +16,9 @@ export const sceneFrames = [INTRO, ...SHOTS.map(shotFrames), OUTRO];
 export const starts = sceneFrames.map((_, i) => sceneFrames.slice(0, i).reduce((a, d) => a + d - T, 0));
 export const totalFrames = sceneFrames.reduce((a, d) => a + d, 0) - T * (sceneFrames.length - 1);
 
-const Sfx: React.FC<{ at: number; src: string; volume: number }> = ({ at, src, volume }) => (
-  <Sequence from={Math.max(0, at)} durationInFrames={100}><Audio src={staticFile(`sfx/${src}.wav`)} volume={volume} /></Sequence>
-);
-
 export const Walkthrough: React.FC = () => {
   const { durationInFrames, fps } = useVideoConfig();
-  const music = (f: number) => interpolate(f, [0, fps, durationInFrames - 2 * fps, durationInFrames], [0, 0.55, 0.55, 0],
+  const music = (f: number) => interpolate(f, [0, fps, durationInFrames - 2 * fps, durationInFrames], [0, 0.7, 0.7, 0],
     { easing: theme.ease.inOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ backgroundColor: theme.colors.bg }}>
@@ -43,9 +39,6 @@ export const Walkthrough: React.FC = () => {
       <Vignette />
 
       <Audio src={staticFile("sfx/music.wav")} volume={music} />
-      <Sfx at={0} src="bloom" volume={0.5} />
-      {starts.slice(1).map((s, i) => <Sfx key={`s${i}`} at={s - 14} src="swell" volume={0.22} />)}
-      <Sfx at={starts[starts.length - 1] + 12} src="bloom" volume={0.45} />
     </AbsoluteFill>
   );
 };

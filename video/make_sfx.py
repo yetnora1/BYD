@@ -1,6 +1,6 @@
-"""Synthesize the video's sound: a calm ambient music bed and two soft effects. No downloads, no licences.
+"""Synthesize the video's soundtrack: a soft electric-piano piece over a warm string pad. No downloads, no licences.
 
-  python video/make_sfx.py   ->  video/public/sfx/{music,swell,bloom}.wav
+  python video/make_sfx.py   ->  video/public/sfx/music.wav
 """
 import wave
 from pathlib import Path
@@ -8,15 +8,14 @@ import numpy as np
 
 SR = 44100
 OUT = Path(__file__).resolve().parent / "public" / "sfx"
-rng = np.random.default_rng(7)
+rng = np.random.default_rng(11)
 
 
 def hz(midi):
     return 440.0 * 2 ** ((midi - 69) / 12)
 
 
-def save(name, left, right=None):
-    right = left if right is None else right
+def save(name, left, right):
     data = np.clip(np.stack([left, right], axis=1), -1, 1)
     OUT.mkdir(parents=True, exist_ok=True)
     with wave.open(str(OUT / f"{name}.wav"), "wb") as w:
@@ -33,19 +32,29 @@ def lowpass(x, cutoff):
     return y
 
 
-def space(x, delays=((0.37, 0.32), (0.74, 0.18), (1.11, 0.09))):
-    """A soft echo tail, so the pad sounds like it sits in a room."""
+def room(x, taps=((0.29, 0.30), (0.53, 0.20), (0.83, 0.12), (1.19, 0.07))):
     y = x.copy()
-    for d, g in delays:
+    for d, g in taps:
         n = int(d * SR)
         y[n:] += x[:-n] * g
     return y
 
 
-def music(seconds=92):
-    """Slow ambient pad: Cmaj9, Am9, Fmaj9, Em7, six seconds each, long fades, held sub bass, no beat."""
-    chords = [[48, 55, 59, 62, 64], [45, 52, 55, 59, 60], [41, 48, 52, 55, 57], [40, 47, 50, 55, 59]]
-    span, attack, release = 6.0, 2.4, 2.8
+def epiano(f, dur, vel):
+    """Rhodes-like FM note: soft attack, bell-warm body, long decay."""
+    t = np.arange(int(dur * SR)) / SR
+    index = 1.3 * np.exp(-t / 0.35) + 0.15
+    tone = np.sin(2 * np.pi * f * t + index * np.sin(2 * np.pi * f * t))
+    env = np.clip(t / 0.018, 0, 1) * np.exp(-t / 1.9)
+    return tone * env * vel
+
+
+def music(seconds=92, bpm=76):
+    # Dmaj9, Bm9, Gmaj9, A6: two bars each, broken chords in quarter notes
+    chords = [[50, 57, 61, 64, 66], [47, 54, 57, 61, 62], [43, 50, 54, 57, 59], [45, 52, 54, 57, 61]]
+    pattern = [0, 2, 4, 3, 1, 3, 4, 2]  # which chord tone each beat plays
+    beat = 60 / bpm
+    span = 8 * beat
     n = int(seconds * SR)
     t = np.arange(n) / SR
     left, right = np.zeros(n), np.zeros(n)
@@ -54,48 +63,40 @@ def music(seconds=92):
         s0 = int(k * span * SR)
         if s0 >= n:
             break
-        s1 = min(n, int((k * span + span + release) * SR))
+        # string pad: three detuned saws per note, heavily filtered, slow swell
+        s1 = min(n, int((k * span + span + 2.5) * SR))
         tt = t[s0:s1] - t[s0]
-        env = np.clip(tt / attack, 0, 1) ** 1.5 * np.exp(-np.clip(tt - span, 0, None) / (release / 3))
-        for j, m in enumerate(notes):
-            f = hz(m + 12)
-            drift = 1 + 0.15 * np.sin(2 * np.pi * (0.07 + 0.02 * j) * tt + j)  # each voice breathes slowly
-            l = np.sin(2 * np.pi * f * 1.002 * tt) + 0.18 * np.sin(2 * np.pi * 2 * f * tt + 0.5)
-            r = np.sin(2 * np.pi * f * 0.998 * tt + 0.3) + 0.18 * np.sin(2 * np.pi * 2 * f * tt + 0.9)
-            left[s0:s1] += env * drift * l * 0.055
-            right[s0:s1] += env * drift * r * 0.055
-        top = hz(notes[-1] + 24)  # a faint shimmer an octave above, with slow tremolo
-        shimmer = env * np.sin(2 * np.pi * top * tt) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.25 * tt)) * 0.012
-        left[s0:s1] += shimmer; right[s0:s1] += shimmer
-        sub = env * np.sin(2 * np.pi * hz(notes[0] - 12) * tt) * 0.09  # held, not pulsed
-        left[s0:s1] += sub; right[s0:s1] += sub
-    fade = np.clip(t / 3.0, 0, 1) * np.clip((seconds - t) / 4.0, 0, 1)
-    left, right = space(lowpass(left * fade, 2200)), space(lowpass(right * fade, 2200))
+        env = np.clip(tt / 1.8, 0, 1) ** 1.6 * np.exp(-np.clip(tt - span, 0, None) / 0.9)
+        pad = np.zeros(s1 - s0)
+        for m in notes[1:4]:
+            for det in (-0.004, 0.0, 0.004):
+                ph = (hz(m) * (1 + det) * tt) % 1.0
+                pad += 2 * ph - 1
+        pad = pad * env * 0.012
+        left[s0:s1] += pad; right[s0:s1] += np.roll(pad, 220)
+        # warm bass on the root, held
+        bass = np.sin(2 * np.pi * hz(notes[0] - 12) * tt) * env * 0.11
+        left[s0:s1] += bass; right[s0:s1] += bass
+        # electric piano: broken chord, gently humanized timing and touch, panned slightly per note
+        for b, idx in enumerate(pattern):
+            m = notes[idx] + 12
+            start = s0 + int((b * beat + rng.uniform(-0.012, 0.012)) * SR)
+            if start >= n or start < 0:
+                continue
+            vel = (0.20 if b % 4 == 0 else 0.15) * rng.uniform(0.85, 1.0)
+            note = epiano(hz(m), 3.6, vel)
+            end = min(n, start + len(note))
+            pan = 0.5 + 0.18 * np.sin(idx * 1.3)
+            left[start:end] += note[: end - start] * (1 - pan) * 2
+            right[start:end] += note[: end - start] * pan * 2
+    fade = np.clip(t / 2.5, 0, 1) * np.clip((seconds - t) / 4.5, 0, 1)
+    left, right = room(lowpass(left * fade, 3400)), room(lowpass(right * fade, 3400))
     peak = max(np.abs(left).max(), np.abs(right).max())
-    save("music", left / peak * 0.55, right / peak * 0.55)
-
-
-def swell(d=1.4):
-    """Soft air swell for scene changes: filtered noise, slow in, slow out."""
-    n = int(d * SR); t = np.arange(n) / SR
-    noise = rng.standard_normal(n)
-    x = lowpass(lowpass(noise, 700), 700) * np.sin(np.pi * t / d) ** 3
-    x = space(x, ((0.21, 0.25), (0.42, 0.12)))
-    save("swell", x / np.abs(x).max() * 0.4, np.roll(x, 140) / np.abs(x).max() * 0.4)
-
-
-def bloom(d=3.2):
-    """Warm low bloom for the opening and the call to action."""
-    n = int(d * SR); t = np.arange(n) / SR
-    env = np.clip(t / 0.5, 0, 1) ** 2 * np.exp(-np.clip(t - 0.5, 0, None) / 1.1)
-    x = (np.sin(2 * np.pi * hz(36) * t) + 0.5 * np.sin(2 * np.pi * hz(43) * t) + 0.25 * np.sin(2 * np.pi * hz(48) * t)) * env
-    x = space(lowpass(x, 900))
-    save("bloom", x / np.abs(x).max() * 0.6)
+    save("music", left / peak * 0.6, right / peak * 0.6)
 
 
 if __name__ == "__main__":
     for old in OUT.glob("*.wav"):
-        if old.stem in ("whoosh", "click", "hit"):
-            old.unlink()  # sounds from the earlier, punchier mix
-    music(); swell(); bloom()
+        old.unlink()  # earlier mixes and effects: this soundtrack is music only
+    music()
     print("wrote", sorted(p.name for p in OUT.glob("*.wav")))
