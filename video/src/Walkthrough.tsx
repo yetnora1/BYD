@@ -17,7 +17,7 @@ export const starts = sceneFrames.map((_, i) => sceneFrames.slice(0, i).reduce((
 export const totalFrames = sceneFrames.reduce((a, d) => a + d, 0) - T * (sceneFrames.length - 1);
 
 const Sfx: React.FC<{ at: number; src: string; volume: number }> = ({ at, src, volume }) => (
-  <Sequence from={Math.max(0, at)} durationInFrames={45}><Audio src={staticFile(`sfx/${src}.wav`)} volume={volume} /></Sequence>
+  <Sequence from={Math.max(0, at)} durationInFrames={100}><Audio src={staticFile(`sfx/${src}.wav`)} volume={volume} /></Sequence>
 );
 
 export const Walkthrough: React.FC = () => {
@@ -43,10 +43,9 @@ export const Walkthrough: React.FC = () => {
       <Vignette />
 
       <Audio src={staticFile("sfx/music.wav")} volume={music} />
-      <Sfx at={4} src="hit" volume={0.75} />
-      {starts.slice(1).map((s, i) => <Sfx key={`w${i}`} at={s - 3} src="whoosh" volume={0.45} />)}
-      {starts.slice(1, -1).map((s, i) => <Sfx key={`c${i}`} at={s + 6} src="click" volume={0.4} />)}
-      <Sfx at={starts[starts.length - 1] + 22} src="hit" volume={0.6} />
+      <Sfx at={0} src="bloom" volume={0.5} />
+      {starts.slice(1).map((s, i) => <Sfx key={`s${i}`} at={s - 14} src="swell" volume={0.22} />)}
+      <Sfx at={starts[starts.length - 1] + 12} src="bloom" volume={0.45} />
     </AbsoluteFill>
   );
 };
