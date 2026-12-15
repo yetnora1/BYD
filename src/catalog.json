@@ -1,0 +1,4008 @@
+{
+ "market": "United Kingdom",
+ "currency": "GBP",
+ "priceNote": "Manufacturer on-the-road (OTR) prices from BYD UK, incl. VAT",
+ "checked": "2026-12-15",
+ "models": [
+  {
+   "id": "ti-7",
+   "name": "Ti 7 DM-p",
+   "tagline": "The 7 Seat Urban Adventure SUV",
+   "powertrain": "hybrid",
+   "priceFrom": 47995,
+   "source": "https://www.byd.com/uk/hybrid-cars/ti-7",
+   "configurator": "https://www.byd.com/uk/configurator/ti-7",
+   "trims": [
+    {
+     "name": "Excellence AWD",
+     "price": 47995,
+     "highlights": [
+      "Up to 74 miles (WLTP) Pure Electric Driving Range with 74kW DC Charging",
+      "7 Seats and 970 l Boot Volume behind the 2nd row",
+      "408 PS with 0-62 mph in 4.8 seconds",
+      "Premium Leather Interior with Heated, Ventilated, & Massaging Front Seats",
+      "Panoramic Glass Roof with Electric Sunshade",
+      "360◦ Camera and Head-Up Display (HUD)",
+      "On-board Drinks Fridge and Warmer (-6◦C to 50◦C)",
+      "15.6” Infotainment Touchscreen & 10.25\" Driver's Display",
+      "Android Auto & Apple Carplay as Standard"
+     ],
+     "colors": [
+      {
+       "name": "Mountain Green",
+       "premium": 1100,
+       "swatch": "/cars/ti-7/sw-exterior-mountaingreen.webp",
+       "views": [
+        "/cars/ti-7/ext-mountaingreen-01.webp",
+        "/cars/ti-7/ext-mountaingreen-02.webp",
+        "/cars/ti-7/ext-mountaingreen-03.webp",
+        "/cars/ti-7/ext-mountaingreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#858e92"
+      },
+      {
+       "name": "Titanium Grey",
+       "premium": 1100,
+       "swatch": "/cars/ti-7/sw-exterior-titaniumgrey.webp",
+       "views": [
+        "/cars/ti-7/ext-titaniumgrey-01.webp",
+        "/cars/ti-7/ext-titaniumgrey-02.webp",
+        "/cars/ti-7/ext-titaniumgrey-03.webp",
+        "/cars/ti-7/ext-titaniumgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#474c56"
+      },
+      {
+       "name": "Jade Green",
+       "premium": 1100,
+       "swatch": "/cars/ti-7/sw-exterior-jadegreen.webp",
+       "views": [
+        "/cars/ti-7/ext-jadegreen-01.webp",
+        "/cars/ti-7/ext-jadegreen-02.webp",
+        "/cars/ti-7/ext-jadegreen-03.webp",
+        "/cars/ti-7/ext-jadegreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#184644"
+      },
+      {
+       "name": "Matte Titanium Grey",
+       "premium": 2000,
+       "swatch": "/cars/ti-7/sw-exterior-mattetitaniumgrey.webp",
+       "views": [
+        "/cars/ti-7/ext-mattetitaniumgrey-01.webp",
+        "/cars/ti-7/ext-mattetitaniumgrey-02.webp",
+        "/cars/ti-7/ext-mattetitaniumgrey-03.webp",
+        "/cars/ti-7/ext-mattetitaniumgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#5f676f"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/ti-7/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/ti-7/ext-obsidianblack-01.webp",
+        "/cars/ti-7/ext-obsidianblack-02.webp",
+        "/cars/ti-7/ext-obsidianblack-03.webp",
+        "/cars/ti-7/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0f1415"
+      },
+      {
+       "name": "Starlight Silver",
+       "premium": 0,
+       "swatch": "/cars/ti-7/sw-exterior-starlightsilver.webp",
+       "views": [
+        "/cars/ti-7/ext-starlightsilver-01.webp",
+        "/cars/ti-7/ext-starlightsilver-02.webp",
+        "/cars/ti-7/ext-starlightsilver-03.webp",
+        "/cars/ti-7/ext-starlightsilver-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#cfced3"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Grey",
+       "swatch": "/cars/ti-7/sw-interior-lightgrey.webp",
+       "shots": [
+        "/cars/ti-7/int-lightgrey-01.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": "/cars/ti-7/sw-interior-black.webp",
+       "shots": [
+        "/cars/ti-7/int-black-01.webp"
+       ]
+      },
+      {
+       "name": "Brown",
+       "swatch": "/cars/ti-7/sw-interior-brown.webp",
+       "shots": [
+        "/cars/ti-7/int-brown-01.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "99",
+     "unit": "miles",
+     "label": "ELECTRIC RANGE(CITY)",
+     "prefix": "Up to"
+    },
+    {
+     "value": "7",
+     "unit": "",
+     "label": "Seats",
+     "prefix": ""
+    },
+    {
+     "value": "4.8",
+     "unit": "s",
+     "label": "0-62 mph",
+     "prefix": "AWD"
+    }
+   ],
+   "story": {
+    "interior": {
+     "title": "Designed for comfort. Powered by technology",
+     "text": "The Ti 7 features a spacious and intelligent cabin designed for modern family life. A clean, horizontal layout enhances the sense of space, while the dashboard features BYD’s signature 15.6-inch central infotainment touchscreen, equipped with Apple CarPlay and Android Auto connectivity."
+    }
+   },
+   "details": [
+    {
+     "title": "Designed for comfort. Powered by technology",
+     "text": "The Ti 7 features a spacious and intelligent cabin designed for modern family life. A clean, horizontal layout enhances the sense of space, while the dashboard features BYD’s signature 15.6-inch central infotainment touchscreen, equipped with Apple CarPlay and Android Auto connectivity.",
+     "image": "/cars/ti-7/int-detail-interior-bc-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "dolphin-surf",
+   "name": "DOLPHIN SURF",
+   "tagline": "The Compact Electric City Car",
+   "powertrain": "electric",
+   "priceFrom": 21975,
+   "source": "https://www.byd.com/uk/electric-cars/dolphin-surf",
+   "configurator": "https://www.byd.com/uk/configurator/dolphin-surf",
+   "trims": [
+    {
+     "name": "Boost",
+     "price": 21975,
+     "highlights": [
+      "43.2 kWh BYD Blade Battery - the safest on the market",
+      "200 miles of electric range - great for inner-city driving",
+      "Rain-sensing wipers for a clear view, whatever the weather",
+      "Comfort on every journey with a 6-way adjustable driver's seat",
+      "Drive fog-free with heated exterior mirrors"
+     ],
+     "colors": [
+      {
+       "name": "Ice Blue",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-iceblue.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-iceblue-01.webp",
+        "/cars/dolphin-surf/ext-iceblue-02.webp",
+        "/cars/dolphin-surf/ext-iceblue-03.webp",
+        "/cars/dolphin-surf/ext-iceblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9cb3cd"
+      },
+      {
+       "name": "Apricity White",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-apricitywhite.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-apricitywhite-01.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-02.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-03.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#cac5b9"
+      },
+      {
+       "name": "Lime Green",
+       "premium": 0,
+       "swatch": "/cars/dolphin-surf/sw-exterior-lemongreen.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-lemongreen-01.webp",
+        "/cars/dolphin-surf/ext-lemongreen-02.webp",
+        "/cars/dolphin-surf/ext-lemongreen-03.webp",
+        "/cars/dolphin-surf/ext-lemongreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#afb345"
+      },
+      {
+       "name": "Polar Night Black",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-polarnightblack.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-polarnightblack-01.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-02.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-03.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#1f2228"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black + Grey",
+       "swatch": "/cars/dolphin-surf/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/dolphin-surf/int-blackgrey-01.webp",
+        "/cars/dolphin-surf/int-blackgrey-02.webp",
+        "/cars/dolphin-surf/int-blackgrey-03.webp",
+        "/cars/dolphin-surf/int-blackgrey-04.webp",
+        "/cars/dolphin-surf/int-blackgrey-05.webp",
+        "/cars/dolphin-surf/int-blackgrey-06.webp",
+        "/cars/dolphin-surf/int-blackgrey-07.webp",
+        "/cars/dolphin-surf/int-blackgrey-08.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Comfort",
+     "price": 23975,
+     "highlights": [
+      "43.2 kWh BYD Blade Battery - the safest on the market",
+      "193 miles of electric range - great for urban driving",
+      "Warm up on cold days with heated front seats",
+      "Automatic LED headlights illuminate the road ahead",
+      "Heated front seats",
+      "Park in the tightest spaces thanks to the 360° view camera",
+      "Stay connected with wireless smartphone charging"
+     ],
+     "colors": [
+      {
+       "name": "Ice Blue",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-iceblue.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-iceblue-01.webp",
+        "/cars/dolphin-surf/ext-iceblue-02.webp",
+        "/cars/dolphin-surf/ext-iceblue-03.webp",
+        "/cars/dolphin-surf/ext-iceblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9cb3cd"
+      },
+      {
+       "name": "Apricity White",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-apricitywhite.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-apricitywhite-01.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-02.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-03.webp",
+        "/cars/dolphin-surf/ext-apricitywhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#cac5b9"
+      },
+      {
+       "name": "Lime Green",
+       "premium": 0,
+       "swatch": "/cars/dolphin-surf/sw-exterior-lemongreen.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-lemongreen-01.webp",
+        "/cars/dolphin-surf/ext-lemongreen-02.webp",
+        "/cars/dolphin-surf/ext-lemongreen-03.webp",
+        "/cars/dolphin-surf/ext-lemongreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#afb345"
+      },
+      {
+       "name": "Polar Night Black",
+       "premium": 650,
+       "swatch": "/cars/dolphin-surf/sw-exterior-polarnightblack.webp",
+       "views": [
+        "/cars/dolphin-surf/ext-polarnightblack-01.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-02.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-03.webp",
+        "/cars/dolphin-surf/ext-polarnightblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#1f2228"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black + Grey",
+       "swatch": "/cars/dolphin-surf/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/dolphin-surf/int-blackgrey-01.webp",
+        "/cars/dolphin-surf/int-blackgrey-02.webp",
+        "/cars/dolphin-surf/int-blackgrey-03.webp",
+        "/cars/dolphin-surf/int-blackgrey-04.webp",
+        "/cars/dolphin-surf/int-blackgrey-05.webp",
+        "/cars/dolphin-surf/int-blackgrey-06.webp",
+        "/cars/dolphin-surf/int-blackgrey-07.webp",
+        "/cars/dolphin-surf/int-blackgrey-08.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "200",
+     "unit": "miles",
+     "label": "WLTP urban combined",
+     "prefix": "Range up to"
+    },
+    {
+     "value": "22",
+     "unit": "mins",
+     "label": "30%-80%",
+     "prefix": "Fast charge in"
+    },
+    {
+     "value": "10.1",
+     "unit": "\"",
+     "label": "touchscreen",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "performance": {
+     "title": "The compact electric car that’s built for the big city",
+     "text": "The BYD DOLPHIN SURF is the cool, fun-loving model from the world’s largest new-energy vehicle brand. It mixes sharp design, a spacious interior, punchy performance and BYD’s trademark in-car technologies – making it the perfect choice for people who don’t want to compromise on features."
+    },
+    "exterior": {
+     "title": "A design where function meets fun",
+     "text": "BYD DOLPHIN SURF has a distinctive stance, with a single-arch profile that creates exceptional cabin space. A wide contour rises along the side of the car for an enhanced sporty look. If you’d like to explore the latest prices for the Dolphin Surf, take a look at our current offers ."
+    },
+    "interior": {
+     "title": "All the tech you’d expect from a BYD",
+     "text": ""
+    }
+   },
+   "details": [
+    {
+     "title": "Safe and easy to use",
+     "text": "The key feature of the entire instrument panel, the 10.1-inch display is just the right height, allowing the driver to drive safely without becoming too distracted from the road ahead or surrounding traffic.",
+     "image": "/cars/dolphin-surf/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Fun flourishes",
+     "text": "The BYD DOLPHIN SURF's air conditioning vents feature rugged lines and a stylish cyber punk-inspired design, for a futuristic, fun and fast-paced feel.",
+     "image": "/cars/dolphin-surf/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "The perfect blend of support and comfort",
+     "text": "For a compact EV, there’s plenty of space, regardless of whether you’re sitting in the DOLPHIN SURF’s front sports seats or the spacious rear cabin. Enjoy the perfect combination of support and comfort with this electric city car. Seats are also available with electrical adjustment and heating. Dime",
+     "image": "/cars/dolphin-surf/int-detail-interior-detail-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "dolphin-g-dm-i",
+   "name": "DOLPHIN G DM-i",
+   "tagline": "The Long-Range Plug-in Hybrid Hatchback",
+   "powertrain": "hybrid",
+   "priceFrom": 23990,
+   "source": "https://www.byd.com/uk/hybrid-cars/dolphin-g-dm-i",
+   "configurator": "https://www.byd.com/uk/configurator/dolphin-g-dm-i",
+   "trims": [
+    {
+     "name": "Active",
+     "price": 23990,
+     "highlights": [
+      "37 miles of pure electric city range",
+      "633 miles of combined range",
+      "425l boot volume",
+      "Adaptive and Intelligent Cruise Control",
+      "BYD Digital Key",
+      "Android Auto & Apple Carplay as Standard"
+     ],
+     "colors": [
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#363e45"
+      },
+      {
+       "name": "Orange Sunset",
+       "premium": 0,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-orangesunset.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c03313"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#121619"
+      },
+      {
+       "name": "Ocean Blue",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-oceanblue.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#093370"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-active-01.webp",
+        "/cars/dolphin-g-dm-i/int-active-02.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Boost",
+     "price": 26990,
+     "highlights": [
+      "93 miles of pure electric city range",
+      "646 miles of combined range",
+      "Heated Seats and Heated Steering Wheel",
+      "12.7\" infotainment touchscreen",
+      "Wireless Phone Charger",
+      "Vehicle-to-Load (V2L)"
+     ],
+     "colors": [
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#7a8288"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#363e45"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#121619"
+      },
+      {
+       "name": "Orange Sunset",
+       "premium": 0,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-orangesunset.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c03313"
+      },
+      {
+       "name": "Ocean Blue",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-oceanblue.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-activeboost-01.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-02.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-03.webp",
+        "/cars/dolphin-g-dm-i/ext-activeboost-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#093370"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-boost-01.webp",
+        "/cars/dolphin-g-dm-i/int-boost-02.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Comfort",
+     "price": 28490,
+     "highlights": [
+      "18\" Diamond Cut Alloys",
+      "Panoramic Roof",
+      "Heads Up Display",
+      "Electrically Adjustable Driver's Seat",
+      "Google Built-In",
+      "360 Degree Camera"
+     ],
+     "colors": [
+      {
+       "name": "Orange Sunset",
+       "premium": 0,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-orangesunset.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-02.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-03.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c03313"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-02.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-03.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#363e45"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-02.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-03.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#7a8288"
+      },
+      {
+       "name": "Ocean Blue",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-oceanblue.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-02.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-03.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#093370"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-02.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-03.webp",
+        "/cars/dolphin-g-dm-i/ext-comfort-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#121619"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/int-comfort-02.webp"
+       ]
+      },
+      {
+       "name": "Grey",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-grey.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-comfort-01.webp",
+        "/cars/dolphin-g-dm-i/int-comfort-02.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Sport",
+     "price": 29490,
+     "highlights": [
+      "18\" Black Alloys",
+      "Colour Matching, Vegan Suede Interior",
+      "Heads Up Display",
+      "Electrically Adjustable Driver's Seat",
+      "Google Built-In",
+      "360 Degree Camera"
+     ],
+     "colors": [
+      {
+       "name": "Orange Sunset",
+       "premium": 0,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-orangesunset.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-sport-01.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-02.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-03.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c03313"
+      },
+      {
+       "name": "Ocean Blue",
+       "premium": 750,
+       "swatch": "/cars/dolphin-g-dm-i/sw-exterior-oceanblue.webp",
+       "views": [
+        "/cars/dolphin-g-dm-i/ext-sport-01.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-02.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-03.webp",
+        "/cars/dolphin-g-dm-i/ext-sport-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#093370"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black + Orange",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-b-orange.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-b-orange-01.webp",
+        "/cars/dolphin-g-dm-i/int-b-orange-02.webp"
+       ]
+      },
+      {
+       "name": "Black + Blue",
+       "swatch": "/cars/dolphin-g-dm-i/sw-interior-b-blue.webp",
+       "shots": [
+        "/cars/dolphin-g-dm-i/int-b-blue-01.webp",
+        "/cars/dolphin-g-dm-i/int-b-blue-02.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "646",
+     "unit": "miles",
+     "label": "WLTP combined range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "9",
+     "unit": "g/km",
+     "label": "CO₂ Emissions-combined",
+     "prefix": "Down to"
+    },
+    {
+     "value": "65.7",
+     "unit": "mpg",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "Up to"
+    },
+    {
+     "value": "4.3",
+     "unit": "L/100km",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "As low as"
+    }
+   ],
+   "story": {
+    "performance": {
+     "title": "BYD DOLPHIN G DM-i. It's not a car, it's the next level",
+     "text": "Designed specifically for Europe, the BYD DOLPHIN G DM-i is the only plug-in hybrid hatchback in its segment, combining outstanding efficiency and advanced technology with the comfort and practicality of a compact hatchback. Powered by BYD’s advanced Super DM technology, the DOLPHIN G DM-i combines the smooth, quiet feel of an EV with 65 miles of city EV range and a combined fuel consumption as low as 65 mpg, it’s in"
+    },
+    "interior": {
+     "title": "Designed Around You",
+     "text": ""
+    }
+   },
+   "details": [
+    {
+     "title": "Designed Around You",
+     "text": "",
+     "image": "/cars/dolphin-g-dm-i/int-detail-interior-bc-1.webp"
+    },
+    {
+     "title": "Connected by Google",
+     "text": "The Dolphin G DM-i features one of the largest touchscreens in its segment: a 12.8-inch central *display with built-in Google Maps, Google Assistant and the Google Play Store**. Stay connected thanks to integrated Google apps from your smartphone, for a more intuitive and futuristic driving experien",
+     "image": "/cars/dolphin-g-dm-i/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Seamless Wireless Charging",
+     "text": "Just power on the vehicle and place your wireless charging-compatible phone on the charging pad, and charging starts automatically. It's fast, simple, and cable-free, so you can power up your phone wherever you’re heading. The clever tilted design keeps it secure when you're on the move.",
+     "image": "/cars/dolphin-g-dm-i/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Light That Moves With You",
+     "text": "Create a personalised cabin atmosphere with 31-colour ambient lighting that adapts to your mood. Synced with your music, the colour of the lights shifts with the rhythm, creating an immersive driving experience.",
+     "image": "/cars/dolphin-g-dm-i/int-detail-interior-detail-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "dolphin",
+   "name": "DOLPHIN",
+   "tagline": "The Agile & Versatile Electric Hatchback",
+   "powertrain": "electric",
+   "priceFrom": 30230,
+   "source": "https://www.byd.com/uk/electric-cars/dolphin",
+   "configurator": "https://www.byd.com/uk/configurator/dolphin",
+   "trims": [
+    {
+     "name": "Comfort",
+     "price": 30230,
+     "highlights": [
+      "Charge from 30-80% in 26 mins",
+      "265 miles of electric range for the daily commute to longer journeys",
+      "Let your car do everything for you with “Hi, BYD” voice control",
+      "Apple CarPlay and Android Auto for entertainment on the go",
+      "Front and outer ISOFIX points for safe and secure car seats",
+      "Turn your car into a power source with Vehicle-to-Load technology"
+     ],
+     "colors": [
+      {
+       "name": "Obsidian Black",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/dolphin/ext-obsidianblack-01.webp",
+        "/cars/dolphin/ext-obsidianblack-02.webp",
+        "/cars/dolphin/ext-obsidianblack-03.webp",
+        "/cars/dolphin/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#1c1e1f"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 0,
+       "swatch": "/cars/dolphin/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/dolphin/ext-skiingwhite-01.webp",
+        "/cars/dolphin/ext-skiingwhite-02.webp",
+        "/cars/dolphin/ext-skiingwhite-03.webp",
+        "/cars/dolphin/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bfc9d1"
+      },
+      {
+       "name": "Atlantis Grey",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-atlantis-grey.webp",
+       "views": [
+        "/cars/dolphin/ext-atlantis-grey-byd-dolphin-comfort-front-view-pc.webp",
+        "/cars/dolphin/ext-atlantis-grey-byd-dolphin-comfort-side-view-pc.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front"
+       ],
+       "hex": "#6c869d"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/dolphin/ext-timegrey-01.webp",
+        "/cars/dolphin/ext-timegrey-02.webp",
+        "/cars/dolphin/ext-timegrey-03.webp",
+        "/cars/dolphin/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#69737b"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black + Grey",
+       "swatch": "/cars/dolphin/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/dolphin/int-blackgrey-01.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Design",
+     "price": 31730,
+     "highlights": [
+      "Let the sunlight in with a panoramic glass roof",
+      "Stay connected on the go with a smartphone wireless charger",
+      "Keep warm on cold days with heated, ventilated front seats",
+      "Rear privacy glass for enhanced security and style"
+     ],
+     "colors": [
+      {
+       "name": "Obsidian Black",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/dolphin/ext-obsidianblack-01.webp",
+        "/cars/dolphin/ext-obsidianblack-02.webp",
+        "/cars/dolphin/ext-obsidianblack-03.webp",
+        "/cars/dolphin/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#1c1e1f"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 0,
+       "swatch": "/cars/dolphin/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/dolphin/ext-skiingwhite-01.webp",
+        "/cars/dolphin/ext-skiingwhite-02.webp",
+        "/cars/dolphin/ext-skiingwhite-03.webp",
+        "/cars/dolphin/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bfc9d1"
+      },
+      {
+       "name": "Atlantis Grey",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-atlantis-grey.webp",
+       "views": [
+        "/cars/dolphin/ext-atlantis-grey-byd-dolphin-comfort-front-view-pc.webp",
+        "/cars/dolphin/ext-atlantis-grey-byd-dolphin-comfort-side-view-pc.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front"
+       ],
+       "hex": "#6c869d"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 650,
+       "swatch": "/cars/dolphin/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/dolphin/ext-timegrey-01.webp",
+        "/cars/dolphin/ext-timegrey-02.webp",
+        "/cars/dolphin/ext-timegrey-03.webp",
+        "/cars/dolphin/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#69737b"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black + Grey",
+       "swatch": "/cars/dolphin/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/dolphin/int-blackgrey-01.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "265",
+     "unit": "miles",
+     "label": "WLTP combined range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "201",
+     "unit": "HP",
+     "label": "Max. power",
+     "prefix": ""
+    },
+    {
+     "value": "7",
+     "unit": "s",
+     "label": "0-62 mph",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "exterior": {
+     "title": "Ocean aesthetics",
+     "text": "The BYD DOLPHIN electric hatchback adopts the new 'Ocean aesthetics' design concept. The sophisticated outline of the bodywork, coupled with sharp crease lines and flowing contours, projects a confident and elegant design underpinned by an all-electric powertrain. Enjoy freedom with the BYD DOLPHIN. Explore the latest prices for the Dolphin, take a look at our current offers ."
+    },
+    "interior": {
+     "title": "Floating center console",
+     "text": "The futuristic suspended centre console design creates a modern, dynamic driving environment. Its metal trim detail that runs across the entire dashboard, forming a beautiful, minimalist curved surface."
+    },
+    "performance": {
+     "title": "BYD Blade Battery",
+     "text": "BYD has been a pioneering name in the battery industry for more than 29 years. Our latest game-changing Blade Battery, found in the BYD DOLPHIN, has passed a series of extreme tests in rigorous conditions making it one of the world's safest batteries."
+    }
+   },
+   "details": [
+    {
+     "title": "Floating center console",
+     "text": "The futuristic suspended centre console design creates a modern, dynamic driving environment. Its metal trim detail that runs across the entire dashboard, forming a beautiful, minimalist curved surface.",
+     "image": "/cars/dolphin/int-detail-interior-bc-1.webp"
+    },
+    {
+     "title": "The large dominant display screen",
+     "text": "serves as the centre of a connected universe, integrating intelligent voice and connected car functions. Drive without distraction in this electric city car while also adding intelligent entertainment to the experience.",
+     "image": "/cars/dolphin/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Easy-going free control",
+     "text": "Key functions and controls are integrated into the centre console using tactile slider switch gear controls, making it simpler and safer for drivers to locate.",
+     "image": "/cars/dolphin/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Panoramic sunroof",
+     "text": "The full-sized panoramic glass roof of this electric hatchback spans the entire cabin, providing unparalleled ultra-wide-angle visibility and allowing light to flood into the spacious interior.",
+     "image": "/cars/dolphin/int-detail-interior-detail-3.webp"
+    },
+    {
+     "title": "Stay Connected",
+     "text": "The BYD DOLPHIN, is equipped with a 4G intelligent connection system bringing leading technology experiences and Over-the-Air(OTA) updates as part of the cloud service.",
+     "image": "/cars/dolphin/int-detail-interior-detail-5.webp"
+    }
+   ]
+  },
+  {
+   "id": "atto-2",
+   "name": "ATTO 2 EV",
+   "tagline": "The Electric Compact Family SUV",
+   "powertrain": "electric",
+   "priceFrom": 34975,
+   "source": "https://www.byd.com/uk/electric-cars/atto-2",
+   "configurator": "https://www.byd.com/uk/configurator/atto-2",
+   "trims": [
+    {
+     "name": "Comfort",
+     "price": 34975,
+     "highlights": [
+      "267 miles of electric range, so you can go a little further",
+      "Charge from 30-80% in 19 minutes",
+      "ISOFIX to keep car seats secure",
+      "Driver's seat with electric lumbar support for comfort on the go",
+      "Rear privacy glass for security and style on every journey"
+     ],
+     "colors": [
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/atto-2/sw-exterior-cosmosblack.webp",
+       "views": [
+        "/cars/atto-2/ext-cosmosblack-01.webp",
+        "/cars/atto-2/ext-cosmosblack-02.webp",
+        "/cars/atto-2/ext-cosmosblack-03.webp",
+        "/cars/atto-2/ext-cosmosblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#111317"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 0,
+       "swatch": "/cars/atto-2/sw-exterior-climbinggrey.webp",
+       "views": [
+        "/cars/atto-2/ext-climbinggrey-01.webp",
+        "/cars/atto-2/ext-climbinggrey-02.webp",
+        "/cars/atto-2/ext-climbinggrey-03.webp",
+        "/cars/atto-2/ext-climbinggrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#373d41"
+      },
+      {
+       "name": "Hiking Green",
+       "premium": 750,
+       "swatch": "/cars/atto-2/sw-exterior-hikinggreen.webp",
+       "views": [
+        "/cars/atto-2/ext-hikinggreen-01.webp",
+        "/cars/atto-2/ext-hikinggreen-02.webp",
+        "/cars/atto-2/ext-hikinggreen-03.webp",
+        "/cars/atto-2/ext-hikinggreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#b9c1ac"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/atto-2/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/atto-2/ext-skiingwhite-01.webp",
+        "/cars/atto-2/ext-skiingwhite-02.webp",
+        "/cars/atto-2/ext-skiingwhite-03.webp",
+        "/cars/atto-2/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bbc3cb"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Beige",
+       "swatch": "/cars/atto-2/sw-interior-beige.webp",
+       "shots": [
+        "/cars/atto-2/int-beige-01.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": "/cars/atto-2/sw-interior-black.webp",
+       "shots": [
+        "/cars/atto-2/int-black-01.webp",
+        "/cars/atto-2/int-black-02.webp",
+        "/cars/atto-2/int-black-03.webp",
+        "/cars/atto-2/int-black-04.webp",
+        "/cars/atto-2/int-black-05.webp",
+        "/cars/atto-2/int-black-06.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "267",
+     "unit": "miles",
+     "label": "WLTP combined",
+     "prefix": "Up to"
+    },
+    {
+     "value": "7.9",
+     "unit": "s",
+     "label": "0-62 mph",
+     "prefix": ""
+    },
+    {
+     "value": "99",
+     "unit": "mph",
+     "label": "Top speed",
+     "prefix": ""
+    }
+   ],
+   "story": {},
+   "details": [
+    {
+     "title": "High-quality materials",
+     "text": "The 15.6-inch ultra-thin floating display offers a high screen-to-body ratio with sharp, vivid visuals. As well as, providing seamless touch control, smart connectivity and real time information on your vehicle.",
+     "image": "/cars/atto-2/int-detail-interior-detail-01.webp"
+    },
+    {
+     "title": "Panoramic roof",
+     "text": "The SEAL 6 DM-i TOURING includes a panoramic sunroof, providing open-air views and a natural light source.",
+     "image": "/cars/atto-2/int-detail-interior-detail-03.webp"
+    }
+   ]
+  },
+  {
+   "id": "atto-2-dm-i",
+   "name": "ATTO 2 DM-i",
+   "tagline": "The Compact Plug-in Hybrid City SUV",
+   "powertrain": "hybrid",
+   "priceFrom": 26995,
+   "source": "https://www.byd.com/uk/hybrid-cars/atto-2-dm-i",
+   "configurator": "https://www.byd.com/uk/configurator/atto-2-dm-i",
+   "trims": [
+    {
+     "name": "Active",
+     "price": 26995,
+     "highlights": [
+      "Up to 577 miles combined range (fuel & battery)",
+      "Premium Active Black Cloth interior",
+      "Reversing Camera with Rear Parking Sensors",
+      "Automatic LED headlights & Rain-Sensing Front Wipers",
+      "12.8” Infotainment Touchscreen & 8.8” Driver’s Display",
+      "Google Automotive Services (GAS) built-in",
+      "Android Auto & Apple Carplay as Standard"
+     ],
+     "colors": [
+      {
+       "name": "Midnight Blue",
+       "premium": 0,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-midnightblue.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-midnightblue-0102.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-02.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-03.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-0402.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0c2f48"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-timegrey-0102.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-02.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-03.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-0402.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#31343c"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-skiingwhite-0102.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-02.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-03.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-0402.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bbc3cb"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-obsidianblack-0102.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-02.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-03.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-0402.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0b0d0f"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/atto-2-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/atto-2-dm-i/int-black-01-active.webp",
+        "/cars/atto-2-dm-i/int-black-02-active.webp",
+        "/cars/atto-2-dm-i/int-black-03-active.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Boost",
+     "price": 29995,
+     "highlights": [
+      "Active Specification +",
+      "Up to 621 miles combined range (fuel & battery)",
+      "High-quality vegan leather interior",
+      "Panoramic roof with electric sunshade",
+      "360◦ Camera with Front & Rear Parking Sensors",
+      "Heated Front Seats & Heated Steering Wheel",
+      "Smartphone Wireless Charging",
+      "Aluminium Roof Rail & Rear Privacy Glass"
+     ],
+     "colors": [
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-skiingwhite-01.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-02.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-03.webp",
+        "/cars/atto-2-dm-i/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bbc3cb"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-timegrey-01.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-02.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-03.webp",
+        "/cars/atto-2-dm-i/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#31343c"
+      },
+      {
+       "name": "Midnight Blue",
+       "premium": 0,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-midnightblue.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-midnightblue-01.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-02.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-03.webp",
+        "/cars/atto-2-dm-i/ext-midnightblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0c2f48"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/atto-2-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/atto-2-dm-i/ext-obsidianblack-01.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-02.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-03.webp",
+        "/cars/atto-2-dm-i/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0b0d0f"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/atto-2-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/atto-2-dm-i/int-black-01.webp",
+        "/cars/atto-2-dm-i/int-black-02.webp",
+        "/cars/atto-2-dm-i/int-black-03.webp",
+        "/cars/atto-2-dm-i/int-black-04.webp"
+       ]
+      },
+      {
+       "name": "Beige",
+       "swatch": "/cars/atto-2-dm-i/sw-interior-beige.webp",
+       "shots": [
+        "/cars/atto-2-dm-i/int-beige-01.webp",
+        "/cars/atto-2-dm-i/int-beige-02.webp",
+        "/cars/atto-2-dm-i/int-beige-03.webp",
+        "/cars/atto-2-dm-i/int-beige-04.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "621",
+     "unit": "miles",
+     "label": "WLTP combined range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "13",
+     "unit": "g/km",
+     "label": "CO₂ Emissions-combined",
+     "prefix": "Down to"
+    },
+    {
+     "value": "55.39",
+     "unit": "mpg",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "Up to"
+    },
+    {
+     "value": "5.1",
+     "unit": "L/100km",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "As low as"
+    }
+   ],
+   "story": {
+    "exterior": {
+     "title": "Compact and stylish",
+     "text": "The ATTO 2 DM-i features a bold front design for a look that turns heads on the road... It's compact, but its presence is not."
+    },
+    "interior": {
+     "title": "Space to enjoy comfort",
+     "text": "The BYD ATTO 2 DM-i Boost’s new interior, features sleek vegan leather seats and ambient lighting, enhancing the quality feel, while a panoramic roof creates a bright, open, and relaxing experience."
+    }
+   },
+   "details": [
+    {
+     "title": "Space to enjoy comfort",
+     "text": "The BYD ATTO 2 DM-i Boost’s new interior, features sleek vegan leather seats and ambient lighting, enhancing the quality feel, while a panoramic roof creates a bright, open, and relaxing experience.",
+     "image": "/cars/atto-2-dm-i/int-detail-interior-bc-1.webp"
+    },
+    {
+     "title": "Designed with life in mind",
+     "text": "An upgraded gear shifter makes space for more storage. Wireless smartphone charging*, a 12.8-inch touchscreen and a driver's glasses compartment means everything you need is always within reach. The front seats deliver exceptional comfort, with six-way electronic adjustment*, heating for colder days",
+     "image": "/cars/atto-2-dm-i/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Control in the palm of your hand",
+     "text": "The steering wheel features an intuitive layout with simple controls including heating on Boost versions for added comfort. A space-saving gear selector comes standard, putting convenience and style right at your fingertips.",
+     "image": "/cars/atto-2-dm-i/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Flexibility for practical journeys",
+     "text": "The BYD ATTO 2 DM-i offers smarter storage, with a spacious 425 litre boot, expandable to 1,335 litres when the rear seats are folded down. Whatever the journey, you'll have space to carry what you need. Dimensions - Length: 4,330 mm - Width: 1,830 mm - Height: 1,675 mm - Wheelbase: 2,620 mm",
+     "image": "/cars/atto-2-dm-i/int-detail-interior-detail-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "atto-3-evo",
+   "name": "ATTO 3 EVO",
+   "tagline": "The Expressive & Dynamic Family SUV",
+   "powertrain": "electric",
+   "priceFrom": 38990,
+   "source": "https://www.byd.com/uk/electric-cars/atto-3-evo",
+   "configurator": "https://www.byd.com/uk/configurator/atto-3-evo",
+   "trims": [
+    {
+     "name": "Design",
+     "price": 38990,
+     "highlights": [
+      "Up to 316 miles range (WLTP)",
+      "High-quality vegan leather interior",
+      "Heated & ventilated front seats",
+      "15.6” infotainment touchscreen & 8.8” driver’s display",
+      "360° Camera",
+      "Android Auto & Apple Carplay as Standard"
+     ],
+     "colors": [
+      {
+       "name": "Iris Blue",
+       "premium": 0,
+       "swatch": "/cars/atto-3-evo/sw-exterior-irisblue.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-irisblue-01.webp",
+        "/cars/atto-3-evo/ext-irisblue-02.webp",
+        "/cars/atto-3-evo/ext-irisblue-03.webp",
+        "/cars/atto-3-evo/ext-irisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#193365"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-timegrey-01.webp",
+        "/cars/atto-3-evo/ext-timegrey-02.webp",
+        "/cars/atto-3-evo/ext-timegrey-03.webp",
+        "/cars/atto-3-evo/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#444d58"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-obsidianblack-01.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-02.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-03.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#181a1e"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-atlantisblue-01.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-02.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-03.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#3b4d67"
+      },
+      {
+       "name": "Ruby Red",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-rubyred.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-rubyred-01.webp",
+        "/cars/atto-3-evo/ext-rubyred-02.webp",
+        "/cars/atto-3-evo/ext-rubyred-03.webp",
+        "/cars/atto-3-evo/ext-rubyred-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#830d1e"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-skiingwhite-01.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-02.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-03.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#8b939a"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Grey",
+       "swatch": "/cars/atto-3-evo/sw-interior-grey.webp",
+       "shots": [
+        "/cars/atto-3-evo/int-grey-01.webp",
+        "/cars/atto-3-evo/int-grey-02.webp",
+        "/cars/atto-3-evo/int-grey-03.webp",
+        "/cars/atto-3-evo/int-grey-04.webp"
+       ]
+      },
+      {
+       "name": "Beige",
+       "swatch": "/cars/atto-3-evo/sw-interior-beige.webp",
+       "shots": [
+        "/cars/atto-3-evo/int-beige-01.webp",
+        "/cars/atto-3-evo/int-beige-02.webp",
+        "/cars/atto-3-evo/int-beige-03.webp",
+        "/cars/atto-3-evo/int-beige-04.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Excellence",
+     "price": 42730,
+     "highlights": [
+      "Up to 292 miles range (WLTP)",
+      "0-62mph in 3.9s",
+      "All Wheel Drive (AWD)",
+      "Head-Up Display (HUD)",
+      "Panoramic sunroof with electric sunshade",
+      "Heated rear seats"
+     ],
+     "colors": [
+      {
+       "name": "Iris Blue",
+       "premium": 0,
+       "swatch": "/cars/atto-3-evo/sw-exterior-irisblue.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-irisblue-01.webp",
+        "/cars/atto-3-evo/ext-irisblue-02.webp",
+        "/cars/atto-3-evo/ext-irisblue-03.webp",
+        "/cars/atto-3-evo/ext-irisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#193365"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-timegrey-01.webp",
+        "/cars/atto-3-evo/ext-timegrey-02.webp",
+        "/cars/atto-3-evo/ext-timegrey-03.webp",
+        "/cars/atto-3-evo/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#444d58"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-obsidianblack-01.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-02.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-03.webp",
+        "/cars/atto-3-evo/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#181a1e"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-atlantisblue-01.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-02.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-03.webp",
+        "/cars/atto-3-evo/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#3b4d67"
+      },
+      {
+       "name": "Ruby Red",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-rubyred.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-rubyred-01.webp",
+        "/cars/atto-3-evo/ext-rubyred-02.webp",
+        "/cars/atto-3-evo/ext-rubyred-03.webp",
+        "/cars/atto-3-evo/ext-rubyred-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#830d1e"
+      },
+      {
+       "name": "Skiing White",
+       "premium": 750,
+       "swatch": "/cars/atto-3-evo/sw-exterior-skiingwhite.webp",
+       "views": [
+        "/cars/atto-3-evo/ext-skiingwhite-01.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-02.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-03.webp",
+        "/cars/atto-3-evo/ext-skiingwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#8b939a"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Grey",
+       "swatch": "/cars/atto-3-evo/sw-interior-grey.webp",
+       "shots": [
+        "/cars/atto-3-evo/int-grey-01.webp",
+        "/cars/atto-3-evo/int-grey-02.webp",
+        "/cars/atto-3-evo/int-grey-04.webp"
+       ]
+      },
+      {
+       "name": "Beige",
+       "swatch": "/cars/atto-3-evo/sw-interior-beige.webp",
+       "shots": [
+        "/cars/atto-3-evo/int-beige-01.webp",
+        "/cars/atto-3-evo/int-beige-02.webp",
+        "/cars/atto-3-evo/int-beige-03.webp",
+        "/cars/atto-3-evo/int-beige-04.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "316",
+     "unit": "miles",
+     "label": "WLTP combined range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "3.90",
+     "unit": "s",
+     "label": "Acceleration 0-62mph (Excellence AWD)",
+     "prefix": "Down to"
+    },
+    {
+     "value": "220",
+     "unit": "kW",
+     "label": "Max. DC Charging",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "exterior": {
+     "title": "",
+     "text": "See the future"
+    },
+    "interior": {
+     "title": "Ready to play",
+     "text": "The cabin has a unique, distinctive style that mixes usability and advanced functions with a sense of fun. This helps the BYD ATTO 3 EVO to provide an engaging driving experience. The streamlined central console brings useful storage space for an airy feel in the front seats."
+    },
+    "performance": {
+     "title": "Prepare to be impressed",
+     "text": "The BYD ATTO 3 EVO has up to 330kW maximum power and all-wheel drive – enough to accelerate from 0-100km/h in just 3.9 second and reach a top speed of 200km/h."
+    }
+   },
+   "details": [
+    {
+     "title": "Light up your feelings",
+     "text": "Multi-coloured ambient lighting listens to your moods and responds automatically to different rhythms of music with flowing illumination.",
+     "image": "/cars/atto-3-evo/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Generous rear-passenger space",
+     "text": "Thanks to BYD's latest e-platform 3.0, the floor in the rear cabin is completely flat, creating a surprisingly large space. The excellent legroom and heated rear seats provide a relaxing space for your family and friends to enjoy every journey.",
+     "image": "/cars/atto-3-evo/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Load up in front",
+     "text": "The ATTO 3 EVO features flexible storage with a 101-litre front trunk – perfect for shopping or charging cables. Dimensions - Length: 4,455 mm - Width: 2,060 mm - Height: 1,615 mm - Wheelbase: 2,720 mm",
+     "image": "/cars/atto-3-evo/int-detail-interior-detail-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "seal",
+   "name": "SEAL",
+   "tagline": "The Dynamic & Intelligent Luxury Electric Saloon",
+   "powertrain": "electric",
+   "priceFrom": 45730,
+   "source": "https://www.byd.com/uk/electric-cars/seal",
+   "configurator": "https://www.byd.com/uk/configurator/seal",
+   "trims": [
+    {
+     "name": "Design",
+     "price": 45730,
+     "highlights": [
+      "354 miles electric range (WLTP Combined)",
+      "5.9 seconds – 0-62 mph",
+      "Panoramic glass roof",
+      "15.6” infotainment touchscreen",
+      "Dynaudio® 12-speaker HiFi sound system",
+      "Rear Wheel Drive"
+     ],
+     "colors": [
+      {
+       "name": "Indigo Grey",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-indigogrey.webp",
+       "views": [
+        "/cars/seal/ext-indigogrey-01.webp",
+        "/cars/seal/ext-indigogrey-02.webp",
+        "/cars/seal/ext-indigogrey-03.webp",
+        "/cars/seal/ext-indigogrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9ba0ac"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 0,
+       "swatch": "/cars/seal/sw-exterior-atlantisgrey.webp",
+       "views": [
+        "/cars/seal/ext-atlantisgrey-01.webp",
+        "/cars/seal/ext-atlantisgrey-02.webp",
+        "/cars/seal/ext-atlantisgrey-03.webp",
+        "/cars/seal/ext-atlantisgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#73839d"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/seal/ext-obsidianblack-01.webp",
+        "/cars/seal/ext-obsidianblack-02.webp",
+        "/cars/seal/ext-obsidianblack-03.webp",
+        "/cars/seal/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#212932"
+      },
+      {
+       "name": "Polar White",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/seal/ext-polarwhite-01.webp",
+        "/cars/seal/ext-polarwhite-02.webp",
+        "/cars/seal/ext-polarwhite-03.webp",
+        "/cars/seal/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#d5d9e1"
+      },
+      {
+       "name": "Ruby Red",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-rubyred.webp",
+       "views": [
+        "/cars/seal/ext-rubyred-01.webp",
+        "/cars/seal/ext-rubyred-02.webp",
+        "/cars/seal/ext-rubyred-03.webp",
+        "/cars/seal/ext-rubyred-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#b81933"
+      },
+      {
+       "name": "Lavender Grey",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-lavendergrey.webp",
+       "views": [
+        "/cars/seal/ext-lavendergrey-01.webp",
+        "/cars/seal/ext-lavendergrey-02.webp",
+        "/cars/seal/ext-lavendergrey-03.webp",
+        "/cars/seal/ext-lavendergrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#89869a"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Tahiti Blue",
+       "swatch": "/cars/seal/sw-interior-tahitiblue.webp",
+       "shots": [
+        "/cars/seal/int-tahitiblue-01.webp",
+        "/cars/seal/int-tahitiblue-02.webp",
+        "/cars/seal/int-tahitiblue-03.webp",
+        "/cars/seal/int-tahitiblue-04.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": "/cars/seal/sw-interior-black.webp",
+       "shots": [
+        "/cars/seal/int-black-01.webp",
+        "/cars/seal/int-black-02.webp",
+        "/cars/seal/int-black-03.webp",
+        "/cars/seal/int-black-04.webp",
+        "/cars/seal/int-black-05.webp",
+        "/cars/seal/int-black-06.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Excellence",
+     "price": 48730,
+     "highlights": [
+      "323 miles electric range (WLTP Combined)",
+      "3.8 seconds – 0-62 mph",
+      "530 PS (390 kW)",
+      "Head-Up Display (HUD)",
+      "All Wheel Drive",
+      "Vehicle To Load (V2L) Power Strip Cable"
+     ],
+     "colors": [
+      {
+       "name": "Indigo Grey",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-indigogrey.webp",
+       "views": [
+        "/cars/seal/ext-indigogrey-01.webp",
+        "/cars/seal/ext-indigogrey-02.webp",
+        "/cars/seal/ext-indigogrey-03.webp",
+        "/cars/seal/ext-indigogrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9ba0ac"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 0,
+       "swatch": "/cars/seal/sw-exterior-atlantisgrey.webp",
+       "views": [
+        "/cars/seal/ext-atlantisgrey-01.webp",
+        "/cars/seal/ext-atlantisgrey-02.webp",
+        "/cars/seal/ext-atlantisgrey-03.webp",
+        "/cars/seal/ext-atlantisgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#73839d"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/seal/ext-obsidianblack-01.webp",
+        "/cars/seal/ext-obsidianblack-02.webp",
+        "/cars/seal/ext-obsidianblack-03.webp",
+        "/cars/seal/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#212932"
+      },
+      {
+       "name": "Polar White",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/seal/ext-polarwhite-01.webp",
+        "/cars/seal/ext-polarwhite-02.webp",
+        "/cars/seal/ext-polarwhite-03.webp",
+        "/cars/seal/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#d5d9e1"
+      },
+      {
+       "name": "Ruby Red",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-rubyred.webp",
+       "views": [
+        "/cars/seal/ext-rubyred-01.webp",
+        "/cars/seal/ext-rubyred-02.webp",
+        "/cars/seal/ext-rubyred-03.webp",
+        "/cars/seal/ext-rubyred-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#b81933"
+      },
+      {
+       "name": "Lavender Grey",
+       "premium": 1100,
+       "swatch": "/cars/seal/sw-exterior-lavendergrey.webp",
+       "views": [
+        "/cars/seal/ext-lavendergrey-01.webp",
+        "/cars/seal/ext-lavendergrey-02.webp",
+        "/cars/seal/ext-lavendergrey-03.webp",
+        "/cars/seal/ext-lavendergrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#89869a"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Tahiti Blue",
+       "swatch": "/cars/seal/sw-interior-tahitiblue.webp",
+       "shots": [
+        "/cars/seal/int-tahitiblue-01.webp",
+        "/cars/seal/int-tahitiblue-02.webp",
+        "/cars/seal/int-tahitiblue-03.webp",
+        "/cars/seal/int-tahitiblue-04.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": "/cars/seal/sw-interior-black.webp",
+       "shots": [
+        "/cars/seal/int-black-01.webp",
+        "/cars/seal/int-black-02.webp",
+        "/cars/seal/int-black-03.webp",
+        "/cars/seal/int-black-04.webp",
+        "/cars/seal/int-black-05.webp",
+        "/cars/seal/int-black-06.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "3.8",
+     "unit": "s",
+     "label": "0-62mph",
+     "prefix": "Down to"
+    },
+    {
+     "value": "354",
+     "unit": "miles",
+     "label": "Electric Range (WLTP Combined)",
+     "prefix": "Up to"
+    },
+    {
+     "value": "82.5",
+     "unit": "kWh",
+     "label": "Battery capacity",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "performance": {
+     "title": "",
+     "text": "Get ready to embark on an exciting road trip with your BYD SEAL ! Featuring a high-performance electric motor of 390kw, the four-wheel drive version can easily accelerate from 0-100km/h in just 3.8 seconds, a truly exhilarating driving experience that's sure to leave you in awe. If you’d like to explore the latest prices for the SEAL, take a look at our current offers ."
+    },
+    "interior": {
+     "title": "",
+     "text": ""
+    }
+   },
+   "details": [
+    {
+     "title": "15.6: high-definition touchscreen",
+     "text": "The centre console features a 15.6-inch multimedia touchscreen to make driving an easier and pleasant experience.",
+     "image": "/cars/seal/int-detail-interior-detail-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "seal-6-dm-i",
+   "name": "SEAL 6 DM-i SALOON",
+   "tagline": "The Ultra Efficient Super Hybrid Saloon",
+   "powertrain": "hybrid",
+   "priceFrom": 34020,
+   "source": "https://www.byd.com/uk/hybrid-cars/seal-6-dm-i",
+   "configurator": "https://www.byd.com/uk/configurator/seal-6-dm-i",
+   "trims": [
+    {
+     "name": "Boost",
+     "price": 34020,
+     "highlights": [
+      "10kWh Battery",
+      "34 miles electric range (WLTP Combined)",
+      "12.8\" infotainment touchscreen",
+      "17’’ Alloy Wheels",
+      "Android & Apple CarPlay"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Blue",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-atlantisblue-01.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-02.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-03.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#294260"
+      },
+      {
+       "name": "Polar White",
+       "premium": 0,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-polarwhite-01.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-02.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-03.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9da3aa"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-obsidianblack-01.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-02.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-03.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#11141a"
+      },
+      {
+       "name": "Sandstone",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-sandstone-01.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-02.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-03.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#a09f96"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Grey",
+       "swatch": null,
+       "shots": [
+        "/cars/seal-6-dm-i/int-blackgrey-01.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-02.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-03.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-04.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-05.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": null,
+       "shots": [
+        "/cars/seal-6-dm-i/int-blueblack-01.webp",
+        "/cars/seal-6-dm-i/int-blueblack-02.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Comfort",
+     "price": 37020,
+     "highlights": [
+      "19kWh Battery",
+      "65 miles electric range (WLTP Combined)",
+      "15.6\" touchscreen",
+      "18’’ Alloy Wheels",
+      "Panoramic Sunroof",
+      "360° view camera",
+      "Smartphone Wireless Charging",
+      "Heated and Ventilated Front Seats​",
+      "Heated Steering Wheel"
+     ],
+     "colors": [
+      {
+       "name": "Polar White",
+       "premium": 0,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-polarwhite-01.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-02.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-03.webp",
+        "/cars/seal-6-dm-i/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#9da3aa"
+      },
+      {
+       "name": "Sandstone",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-sandstone-01.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-02.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-03.webp",
+        "/cars/seal-6-dm-i/ext-sandstone-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#a09f96"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-obsidianblack-01.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-02.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-03.webp",
+        "/cars/seal-6-dm-i/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#11141a"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 1100,
+       "swatch": null,
+       "views": [
+        "/cars/seal-6-dm-i/ext-atlantisblue-01.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-02.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-03.webp",
+        "/cars/seal-6-dm-i/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#294260"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": null,
+       "shots": [
+        "/cars/seal-6-dm-i/int-blueblack-01.webp",
+        "/cars/seal-6-dm-i/int-blueblack-02.webp"
+       ]
+      },
+      {
+       "name": "Grey",
+       "swatch": null,
+       "shots": [
+        "/cars/seal-6-dm-i/int-blackgrey-01.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-02.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-03.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-04.webp",
+        "/cars/seal-6-dm-i/int-blackgrey-05.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [],
+   "story": {},
+   "details": []
+  },
+  {
+   "id": "seal-6-dm-i-touring",
+   "name": "SEAL 6 DM-i TOURING",
+   "tagline": "The Ultra Efficient Super Hybrid Estate",
+   "powertrain": "hybrid",
+   "priceFrom": 35020,
+   "source": "https://www.byd.com/uk/hybrid-cars/seal-6-dm-i-touring",
+   "configurator": "https://www.byd.com/uk/configurator/seal-6-dm-i-touring",
+   "trims": [
+    {
+     "name": "Boost",
+     "price": 35020,
+     "highlights": [
+      "10kWh Battery",
+      "31 miles electric range (WLTP Combined)",
+      "12.8\" infotainment touchscreen",
+      "17’’ Alloy Wheels",
+      "Android & Apple CarPlay"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Blue",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#2f4b6f"
+      },
+      {
+       "name": "Polar White",
+       "premium": 0,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#a2aab3"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0f151c"
+      },
+      {
+       "name": "Sandstone",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-sandstone.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-sandstone-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#959691"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Grey",
+       "swatch": "/cars/seal-6-dm-i-touring/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/seal-6-dm-i-touring/int-blackgrey-01.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-02.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-03.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-04.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-05.webp"
+       ]
+      },
+      {
+       "name": "Black",
+       "swatch": "/cars/seal-6-dm-i-touring/sw-interior-blueblack.webp",
+       "shots": [
+        "/cars/seal-6-dm-i-touring/int-blueblack-01.webp",
+        "/cars/seal-6-dm-i-touring/int-blueblack-02.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Comfort",
+     "price": 38020,
+     "highlights": [
+      "19kWh Battery",
+      "62 miles electric range (WLTP Combined)",
+      "15.6\" touchscreen",
+      "18’’ Alloy Wheels",
+      "Panoramic Sunroof",
+      "360° view camera",
+      "Smartphone Wireless Charging",
+      "Heated and Ventilated Front Seats​",
+      "Heated Steering Wheel"
+     ],
+     "colors": [
+      {
+       "name": "Polar White",
+       "premium": 0,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#a2aab3"
+      },
+      {
+       "name": "Sandstone",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-sandstone.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-sandstone-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-sandstone-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#959691"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#0f151c"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 1100,
+       "swatch": "/cars/seal-6-dm-i-touring/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-01.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-02.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-03.webp",
+        "/cars/seal-6-dm-i-touring/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#2f4b6f"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/seal-6-dm-i-touring/sw-interior-blueblack.webp",
+       "shots": [
+        "/cars/seal-6-dm-i-touring/int-blueblack-01.webp",
+        "/cars/seal-6-dm-i-touring/int-blueblack-02.webp"
+       ]
+      },
+      {
+       "name": "Grey",
+       "swatch": "/cars/seal-6-dm-i-touring/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/seal-6-dm-i-touring/int-blackgrey-01.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-02.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-03.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-04.webp",
+        "/cars/seal-6-dm-i-touring/int-blackgrey-05.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "839",
+     "unit": "miles",
+     "label": "WLTP Combined Range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "38",
+     "unit": "g/km",
+     "label": "CO2 Emissions(Comfort Trim)",
+     "prefix": "Down to"
+    },
+    {
+     "value": "58.9",
+     "unit": "mpg",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": ""
+    },
+    {
+     "value": "4.8",
+     "unit": "L/100km",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "exterior": {
+     "title": "Ocean-inspired design",
+     "text": "The SEAL 6 DM-i TOURING combines BYD’s signature design language with a practical, spacious cabin layout. The front features smooth, ocean-like lines and a sharper lower section that gives it a clean, modern look. If you’d like to explore the latest prices for the SEAL 6 DM-i Touring, take a look at our current offers ."
+    },
+    "interior": {
+     "title": "Spacious, comfortable cabin",
+     "text": "Flowing lines create a strong sense of continuity and immersion throughout. The sculpted wraparound design brings a striking visual impact and a comfortable ambiance."
+    },
+    "performance": {
+     "title": "Fast, convenient hybrid charging",
+     "text": "Fast DC charging combined with Super DM Hybrid technology provides excellent electric-only range on a single charge."
+    }
+   },
+   "details": [
+    {
+     "title": "15.6\" Floating touchscreen",
+     "text": "The 15.6-inch ultra-thin floating display offers a high screen-to-body ratio with sharp, vivid visuals. As well as, providing seamless touch control, smart connectivity and real time information on your vehicle.",
+     "image": "/cars/seal-6-dm-i-touring/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Smart steering",
+     "text": "The steering wheel offers an optimised button layout for effortless control, with heated options on higher trims for added comfort. A compact electronic gear selector provides a clean, integrated driving experience.",
+     "image": "/cars/seal-6-dm-i-touring/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Panoramic sunroof",
+     "text": "The SEAL 6 DM-i TOURING includes a panoramic sunroof, providing open-air views and a natural light source.",
+     "image": "/cars/seal-6-dm-i-touring/int-detail-interior-detail-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "seal-u-dm-i",
+   "name": "SEAL U DM-i",
+   "tagline": "The Best-Selling Plug-In Hybrid SUV",
+   "powertrain": "hybrid",
+   "priceFrom": 34995,
+   "source": "https://www.byd.com/uk/hybrid-cars/seal-u-dm-i",
+   "configurator": "https://www.byd.com/uk/configurator/seal-u-dm-i",
+   "trims": [
+    {
+     "name": "Boost",
+     "price": 34995,
+     "highlights": [
+      "18.3 kWh Battery",
+      "1.5L High-efficiency petrol engine",
+      "50 miles electric range (WLTP Combined)",
+      "15.6\" infotainment touchscreen",
+      "Panoramic Sunroof",
+      "Infinity® Sound System - 10 speakers",
+      "Vegan leather interior",
+      "19\" Alloy Wheels"
+     ],
+     "colors": [
+      {
+       "name": "Snow White",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-snowwhite.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-snow-white-01.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-02.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-03.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c2c6c7"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 0,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-time-grey-01.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-02.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-03.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#343945"
+      },
+      {
+       "name": "Sky Blue",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-tianqing.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-tianqing-01.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-02.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-03.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#64788d"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-delanblack.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-delan-black-01.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-02.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-03.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#100d0e"
+      }
+     ],
+     "interiors": []
+    },
+    {
+     "name": "Comfort",
+     "price": 36995,
+     "highlights": [
+      "Boost specification+",
+      "26.6 kWh Battery",
+      "1.5L High-efficiency petrol engine",
+      "78 miles electric range (WLTP Combined)"
+     ],
+     "colors": [
+      {
+       "name": "Snow White",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-snowwhite.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-snow-white-01.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-02.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-03.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c2c6c7"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 0,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-time-grey-01.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-02.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-03.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#343945"
+      },
+      {
+       "name": "Sky Blue",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-tianqing.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-tianqing-01.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-02.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-03.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#64788d"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-delanblack.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-delan-black-01.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-02.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-03.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#100d0e"
+      }
+     ],
+     "interiors": []
+    },
+    {
+     "name": "Design",
+     "price": 39995,
+     "highlights": [
+      "18.3 kWh Battery",
+      "1.5Ti Turbo-powered petrol engine",
+      "43 miles electric range (WLTP Combined)",
+      "238 kW (324 PS)",
+      "5.9 seconds - 0-62 mph",
+      "All Wheel Drive",
+      "Additional driving modes: Sand, Mud",
+      "Vehicle To Load (V2L) Power Strip cable"
+     ],
+     "colors": [
+      {
+       "name": "Snow White",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-snowwhite.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-snow-white-01.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-02.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-03.webp",
+        "/cars/seal-u-dm-i/ext-snow-white-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#c2c6c7"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 0,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-time-grey-01.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-02.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-03.webp",
+        "/cars/seal-u-dm-i/ext-time-grey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#343945"
+      },
+      {
+       "name": "Sky Blue",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-tianqing.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-tianqing-01.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-02.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-03.webp",
+        "/cars/seal-u-dm-i/ext-tianqing-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#64788d"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/seal-u-dm-i/sw-exterior-delanblack.webp",
+       "views": [
+        "/cars/seal-u-dm-i/ext-delan-black-01.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-02.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-03.webp",
+        "/cars/seal-u-dm-i/ext-delan-black-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#100d0e"
+      }
+     ],
+     "interiors": []
+    }
+   ],
+   "stats": [
+    {
+     "value": "699",
+     "unit": "miles",
+     "label": "WLTP Combined Range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "9",
+     "unit": "g/km",
+     "label": "CO2 Emissions(Comfort Trim)",
+     "prefix": "Down to"
+    },
+    {
+     "value": "51.4",
+     "unit": "mpg",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": ""
+    },
+    {
+     "value": "5.49",
+     "unit": "L/100km",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "interior": {
+     "title": "Futuristic Floating Centre Console",
+     "text": "The BYD SEAL U DM-i's interior features a futuristic design, highlighted by a floating centre console with a double-layer storage compartment that combines practicality with elegance."
+    },
+    "performance": {
+     "title": "An eco-friendly, efficient and exhilerating driving experience",
+     "text": "As a PHEV SUV, BYD SEAL U DM-i offers an exceptional eco-friendly driving experience. It combines energy efficiency and fuel economy with quick and responsive acceleration, as well as quiet and smooth ride comfort."
+    }
+   },
+   "details": [
+    {
+     "title": "Futuristic Floating Centre Console",
+     "text": "The BYD SEAL U DM-i's interior features a futuristic design, highlighted by a floating centre console with a double-layer storage compartment that combines practicality with elegance.",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-bc-1.webp"
+    },
+    {
+     "title": "Always-In-Touch Rotatable Screen",
+     "text": "The BYD SEAL U DM-i features a large, rotatable touchscreen that acts as a central control hub for connectivity and infotainment. Intelligent voice seamlessly connects with multifunctional features, ensuring a stress-free and enjoyable driving experience that offers real-time information at a glance",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Oceanic Crystal Gear Levers",
+     "text": "The interior design of the BYD SEAL U DM-i takes inspiration from the ocean's beauty, as seen in the captivating crystal gear lever. Essential function buttons surround this stunning feature and add to the overall aesthetic of the BYD SEAL U DM-i. It also provides easy control at your fingertips.",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Light and Airy Panoramic Roof",
+     "text": "Experience the beauty of natural light and the freedom of the great outdoors with the plug-in hybrid SUV’s expansive sliding panoramic sunroof. Whether it's a clear blue sky or a captivating starry night, this feature allows ample light and fresh air to enter the cabin, making you feel more connecte",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-detail-3.webp"
+    },
+    {
+     "title": "Immersive Enjoyment",
+     "text": "The BYD SEAL U DM-i provides an outstanding driving experience. The vehicle is equipped with advanced NVH (Noise, Vibration, and Harshness) technology, ensuring a calm and relaxed atmosphere during travel. Plus, the high-quality audio system on board features cutting-edge speakers that deliver an im",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-detail-4.webp"
+    },
+    {
+     "title": "Safe Head-Up Display",
+     "text": "The BYD SEAL U DM-i comes with head-up technology that efficiently displays crucial information on the windshield. This advanced feature ensures that critical data remains in the driver's line of sight, promoting greater awareness and focus on the road.",
+     "image": "/cars/seal-u-dm-i/int-detail-interior-detail-5.webp"
+    }
+   ]
+  },
+  {
+   "id": "sealion-5-dm-i",
+   "name": "SEALION 5 DM-i",
+   "tagline": "The Super Plug-In Hybrid Family SUV",
+   "powertrain": "hybrid",
+   "priceFrom": 29995,
+   "source": "https://www.byd.com/uk/hybrid-cars/sealion-5-dm-i",
+   "configurator": "https://www.byd.com/uk/configurator/sealion-5-dm-i",
+   "trims": [
+    {
+     "name": "Comfort",
+     "price": 29995,
+     "highlights": [
+      "Up to 616 miles combined range (fuel & battery)",
+      "High-quality vegan leather interior",
+      "12.8” Touchscreen & 8.8” Driver’s Display",
+      "Intelligent & Adaptive Cruise Control",
+      "Android Auto & Apple Carplay as Standard",
+      "Keyless Entry"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Blue",
+       "premium": 0,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-atlantisblue-01.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-02.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-03.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#405579"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-obsidianblack-01.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-02.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-03.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#15191f"
+      },
+      {
+       "name": "Polar White",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-polarwhite-01.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-02.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-03.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bec4c9"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-timegrey-01.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-02.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-03.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#4c545d"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/sealion-5-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/sealion-5-dm-i/int-black-01.webp",
+        "/cars/sealion-5-dm-i/int-black-02.webp",
+        "/cars/sealion-5-dm-i/int-black-03.webp",
+        "/cars/sealion-5-dm-i/int-black-04.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Design",
+     "price": 32995,
+     "highlights": [
+      "Comfort specification+",
+      "Up to 631 miles combined range (fuel & battery)",
+      "360° Camera",
+      "Heated Front Seats",
+      "Electric Tailgate",
+      "Wireless smartphone charger"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Blue",
+       "premium": 0,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-atlantisblue.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-atlantisblue-01.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-02.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-03.webp",
+        "/cars/sealion-5-dm-i/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#405579"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-obsidianblack-01.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-02.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-03.webp",
+        "/cars/sealion-5-dm-i/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#15191f"
+      },
+      {
+       "name": "Polar White",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-polarwhite-01.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-02.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-03.webp",
+        "/cars/sealion-5-dm-i/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bec4c9"
+      },
+      {
+       "name": "Time Grey",
+       "premium": 850,
+       "swatch": "/cars/sealion-5-dm-i/sw-exterior-timegrey.webp",
+       "views": [
+        "/cars/sealion-5-dm-i/ext-timegrey-01.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-02.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-03.webp",
+        "/cars/sealion-5-dm-i/ext-timegrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#4c545d"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/sealion-5-dm-i/sw-interior-black.webp",
+       "shots": [
+        "/cars/sealion-5-dm-i/int-black-01.webp",
+        "/cars/sealion-5-dm-i/int-black-02.webp",
+        "/cars/sealion-5-dm-i/int-black-03.webp",
+        "/cars/sealion-5-dm-i/int-black-04.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "631",
+     "unit": "miles",
+     "label": "WLTP combined range",
+     "prefix": "Up to"
+    },
+    {
+     "value": "14",
+     "unit": "g/km",
+     "label": "CO₂ Emissions-combined",
+     "prefix": "Down to"
+    },
+    {
+     "value": "53.3",
+     "unit": "mpg",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "Up to"
+    },
+    {
+     "value": "5.3",
+     "unit": "L/100km",
+     "label": "Fuel Consumption - WLTP combined",
+     "prefix": "As low as"
+    }
+   ],
+   "story": {
+    "performance": {
+     "title": "Designed to fit your family’s lifestyle",
+     "text": "The BYD SEALION 5 DM-i brings together style and strength. Its wide, confident look, inspired by BYD’s signature “Dragon Face” design, makes it a car that feels safe, modern and ready for anything your family has planned. If you’d like to explore the latest prices for the Sealion 5 DM-i, take a look at our current offers ."
+    },
+    "exterior": {
+     "title": "",
+     "text": ""
+    },
+    "interior": {
+     "title": "Space to enjoy comfort",
+     "text": "The centre console features an elegant \"floating\" design, combining style and practicality. Its generous storage space and large, easily accessible touchscreen offer optimal user comfort and a smooth driving experience aboard the SEALION 5 DM-i Super Hybrid SUV. *Brown interior not available in the UK"
+    }
+   },
+   "details": [
+    {
+     "title": "Adjust your cabin with ease",
+     "text": "Change the air-conditioning settings with three fingers thanks to the multi-touch 12.8-inch touchscreen. Use the multi-function steering wheel for cruise control and multimedia, for adjustments without taking your hands off the wheel.",
+     "image": "/cars/sealion-5-dm-i/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Space for everyone to get comfortable",
+     "text": "The SEALION 5 DM-i comes with ample legroom, with a flat floor so three passengers can sit comfortably. There’s enough room for adults to travel in comfort—even on long journeys.",
+     "image": "/cars/sealion-5-dm-i/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Sit back and relax with premium comfort seats",
+     "text": "Bespoke eco-friendly vegan leather seats provide better wear and stain resistance. The driver’s seat comes with six-way electric adjustment and heating, while the front passenger seat features four-way power adjustment and heating.",
+     "image": "/cars/sealion-5-dm-i/int-detail-interior-detail-3.webp"
+    },
+    {
+     "title": "Versatile bootspace",
+     "text": "With a generous 463-litre capacity, the SEALION 5 DM-i’s trunk is more than big enough for suitcases and shopping bags. Dimensions - Length: 4,738 mm - Width: 1,860 mm - Height: 1,710 mm - Wheelbase: 2,712 mm",
+     "image": "/cars/sealion-5-dm-i/int-detail-interior-detail-4.webp"
+    },
+    {
+     "title": "More space when you need it",
+     "text": "Folding down the 40:60-split rear seat extends the SEALION 5 DM-i’s boot capacity to 1410 litres. A flat rear floor makes it easy to load heavy and oversized bags and boxes.",
+     "image": "/cars/sealion-5-dm-i/int-detail-interior-detail-5.webp"
+    }
+   ]
+  },
+  {
+   "id": "sealion-7",
+   "name": "SEALION 7",
+   "tagline": "The Dynamic & Intelligent Luxury Electric SUV",
+   "powertrain": "electric",
+   "priceFrom": 47025,
+   "source": "https://www.byd.com/uk/electric-cars/sealion-7",
+   "configurator": "https://www.byd.com/uk/configurator/sealion-7",
+   "trims": [
+    {
+     "name": "Comfort",
+     "price": 47025,
+     "highlights": [
+      "82.5 kWh Battery",
+      "300 miles electric range (WLTP Combined)",
+      "6.7 seconds - 0-62 mph",
+      "Rear Wheel Drive",
+      "15.6\" infotainment touchscreen",
+      "360°Panoramic Camera",
+      "Dynaudio® sound system, 12 speakers",
+      "Panoramic Glass Roof, Electrically Adjustable Sunshade"
+     ],
+     "colors": [
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/sealion-7/ext-obsidianblack-01.webp",
+        "/cars/sealion-7/ext-obsidianblack-02.webp",
+        "/cars/sealion-7/ext-obsidianblack-03.webp",
+        "/cars/sealion-7/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#181b21"
+      },
+      {
+       "name": "Indigo Grey",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-indigogrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-indigogrey-01.webp",
+        "/cars/sealion-7/ext-indigogrey-02.webp",
+        "/cars/sealion-7/ext-indigogrey-03.webp",
+        "/cars/sealion-7/ext-indigogrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#777d81"
+      },
+      {
+       "name": "Polar White",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/sealion-7/ext-polarwhite-01.webp",
+        "/cars/sealion-7/ext-polarwhite-02.webp",
+        "/cars/sealion-7/ext-polarwhite-03.webp",
+        "/cars/sealion-7/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#caced1"
+      },
+      {
+       "name": "Atlantis Grey",
+       "premium": 0,
+       "swatch": "/cars/sealion-7/sw-exterior-atlantisgrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-atlantisgrey-01.webp",
+        "/cars/sealion-7/ext-atlantisgrey-02.webp",
+        "/cars/sealion-7/ext-atlantisgrey-03.webp",
+        "/cars/sealion-7/ext-atlantisgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#2c3949"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/sealion-7/sw-interior-black.webp",
+       "shots": [
+        "/cars/sealion-7/int-black-01.webp",
+        "/cars/sealion-7/int-black-02.webp",
+        "/cars/sealion-7/int-black-03.webp",
+        "/cars/sealion-7/int-black-04.webp",
+        "/cars/sealion-7/int-black-05.webp",
+        "/cars/sealion-7/int-black-06.webp",
+        "/cars/sealion-7/int-black-07.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Design AWD",
+     "price": 52025,
+     "highlights": [
+      "82.5 kWh Battery",
+      "283 miles electric range (WLTP Combined)",
+      "4.5 seconds - 0-62 mph",
+      "All Wheel Drive",
+      "20\" Bi-Colour alloy wheels"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Grey",
+       "premium": 0,
+       "swatch": "/cars/sealion-7/sw-exterior-atlantisgrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-atlantisgrey-01.webp",
+        "/cars/sealion-7/ext-atlantisgrey-02.webp",
+        "/cars/sealion-7/ext-atlantisgrey-03.webp",
+        "/cars/sealion-7/ext-atlantisgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#2c3949"
+      },
+      {
+       "name": "Polar White",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/sealion-7/ext-polarwhite-01.webp",
+        "/cars/sealion-7/ext-polarwhite-02.webp",
+        "/cars/sealion-7/ext-polarwhite-03.webp",
+        "/cars/sealion-7/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#caced1"
+      },
+      {
+       "name": "Indigo Grey",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-indigogrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-indigogrey-01.webp",
+        "/cars/sealion-7/ext-indigogrey-02.webp",
+        "/cars/sealion-7/ext-indigogrey-03.webp",
+        "/cars/sealion-7/ext-indigogrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#777d81"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/sealion-7/ext-obsidianblack-01.webp",
+        "/cars/sealion-7/ext-obsidianblack-02.webp",
+        "/cars/sealion-7/ext-obsidianblack-03.webp",
+        "/cars/sealion-7/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#181b21"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/sealion-7/sw-interior-black.webp",
+       "shots": [
+        "/cars/sealion-7/int-black-01.webp",
+        "/cars/sealion-7/int-black-02.webp",
+        "/cars/sealion-7/int-black-03.webp",
+        "/cars/sealion-7/int-black-04.webp",
+        "/cars/sealion-7/int-black-05.webp",
+        "/cars/sealion-7/int-black-06.webp",
+        "/cars/sealion-7/int-black-07.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Excellence AWD",
+     "price": 59025,
+     "highlights": [
+      "91.3 kWh Battery",
+      "312 miles electric range (WLTP Combined)",
+      "4.5 seconds - 0-62 mph",
+      "All Wheel Drive",
+      "Nappa leather seats",
+      "Head-Up Display (HUD)",
+      "MAX. DC Charging Power – 230kW"
+     ],
+     "colors": [
+      {
+       "name": "Atlantis Grey",
+       "premium": 0,
+       "swatch": "/cars/sealion-7/sw-exterior-atlantisgrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-atlantisgrey-01.webp",
+        "/cars/sealion-7/ext-atlantisgrey-02.webp",
+        "/cars/sealion-7/ext-atlantisgrey-03.webp",
+        "/cars/sealion-7/ext-atlantisgrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#2c3949"
+      },
+      {
+       "name": "Polar White",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-polarwhite.webp",
+       "views": [
+        "/cars/sealion-7/ext-polarwhite-01.webp",
+        "/cars/sealion-7/ext-polarwhite-02.webp",
+        "/cars/sealion-7/ext-polarwhite-03.webp",
+        "/cars/sealion-7/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#caced1"
+      },
+      {
+       "name": "Indigo Grey",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-indigogrey.webp",
+       "views": [
+        "/cars/sealion-7/ext-indigogrey-01.webp",
+        "/cars/sealion-7/ext-indigogrey-02.webp",
+        "/cars/sealion-7/ext-indigogrey-03.webp",
+        "/cars/sealion-7/ext-indigogrey-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#777d81"
+      },
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/sealion-7/sw-exterior-obsidianblack.webp",
+       "views": [
+        "/cars/sealion-7/ext-obsidianblack-01.webp",
+        "/cars/sealion-7/ext-obsidianblack-02.webp",
+        "/cars/sealion-7/ext-obsidianblack-03.webp",
+        "/cars/sealion-7/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#181b21"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": "/cars/sealion-7/sw-interior-black.webp",
+       "shots": [
+        "/cars/sealion-7/int-black-01.webp",
+        "/cars/sealion-7/int-black-02.webp",
+        "/cars/sealion-7/int-black-03.webp",
+        "/cars/sealion-7/int-black-04.webp",
+        "/cars/sealion-7/int-black-05.webp",
+        "/cars/sealion-7/int-black-06.webp",
+        "/cars/sealion-7/int-black-07.webp"
+       ]
+      },
+      {
+       "name": "Tahiti Blue",
+       "swatch": "/cars/sealion-7/sw-interior-blackgrey.webp",
+       "shots": [
+        "/cars/sealion-7/int-tahitiblue-01.webp",
+        "/cars/sealion-7/int-tahitiblue-02.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "91.3",
+     "unit": "kWh",
+     "label": "Battery capacity",
+     "prefix": "Up to"
+    },
+    {
+     "value": "4.5",
+     "unit": "seconds",
+     "label": "0 - 62 mph",
+     "prefix": "Down to"
+    },
+    {
+     "value": "133",
+     "unit": "mph",
+     "label": "Top speed",
+     "prefix": ""
+    }
+   ],
+   "story": {
+    "exterior": {
+     "title": "Ocean aesthetics with a dynamic edge",
+     "text": "Designed by BYD's Global Design Director, Wolfgang Egger, the BYD SEALION 7 is more than just an SUV—it's a lifestyle statement. Seamlessly blending ocean-inspired aesthetics with cutting-edge innovation, this SUV is crafted for those who live life at full charge. If you’d like to explore the latest prices for the SEALION 7, take a look at our current offers ."
+    },
+    "interior": {
+     "title": "Reinventing the senses with a new level of aspiration",
+     "text": "Inspired by the dynamic flow and speed of sailboat racing, the BYD SEALION 7’s interior embodies a sense of movement, suspension, and volume. This design creates a cohesive and immersive atmosphere, where every element feels like it’s floating in harmony with the waves."
+    },
+    "performance": {
+     "title": "Drive with purpose",
+     "text": "Feel the thrill of high-performance driving with BYD SEALION 7's electric motor that reaches an impressive 23,000 RPM. The AWD version sprints from 0-100 km/h in just 4.5 seconds. With a top speed of 215 km/h, the BYD SEALION 7 is one of the best SUVs around, combining power, speed, and precision for an exhilarating drive."
+    }
+   },
+   "details": [
+    {
+     "title": "15.6” rotating centre screen",
+     "text": "Stay ahead of the curve with a 15.6” rotating touchscreen that adapts to your needs. Whether you’re navigating through a busy city or winding down with your favourite playlist, this screen ensures you’re always connected and in control.",
+     "image": "/cars/sealion-7/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "Adaptive ambience",
+     "text": "Create the perfect environment inside the car with 128-colour ambient lighting. Whether you need a calming space after a long day or an energising atmosphere for an early morning commute, the BYD SEALION 7 adapts to your every mood.",
+     "image": "/cars/sealion-7/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Immersive audio experience",
+     "text": "Turn every drive into a personal concert with the rich, high-fidelity sound from 12 Dynaudio speakers. Your journey becomes more than just a commute; it’s a fully immersive experience.",
+     "image": "/cars/sealion-7/int-detail-interior-detail-3.webp"
+    },
+    {
+     "title": "Head-up display: safety and simplicity at a glance",
+     "text": "The BYD SEALION 7’s advanced Head-Up Display (HUD) makes every drive simpler and safer by projecting essential driving information directly onto the windshield. This feature allows you to keep your eyes on the road and hands on the wheel, minimising distractions and ensuring you stay focused on what",
+     "image": "/cars/sealion-7/int-detail-interior-detail-4.webp"
+    },
+    {
+     "title": "Panoramic sunroof with electric sunshade",
+     "text": "The BYD SEALION 7’s panoramic sunroof fills the cabin with natural light, creating a sense of openness and wonder for everyone on board. Whether you're in the front or rear seats, the expansive glass roof invites you to immerse yourself in the beauty of your surroundings, making each journey feel li",
+     "image": "/cars/sealion-7/int-detail-interior-detail-5.webp"
+    },
+    {
+     "title": "A tranquil space in every journey",
+     "text": "Enjoy peace and quiet with the BYD SEALION 7’s expertly engineered quiet cabin. Meticulously crafted to reduce noise, vibration, and harshness, this superb electric SUV creates a serene environment, allowing you to focus on what matters most. Dimensions - Length: 5,146 mm - Width: 1,995 mm - Height:",
+     "image": "/cars/sealion-7/int-detail-interior-detail-6.webp"
+    }
+   ]
+  },
+  {
+   "id": "shark",
+   "name": "SHARK",
+   "tagline": "The Dual Mode Off-Road Plug-in Hybrid Pick-Up",
+   "powertrain": "hybrid",
+   "priceFrom": 47295,
+   "source": "https://www.byd.com/uk/hybrid-cars/shark",
+   "configurator": "https://www.byd.com/uk/configurator/shark",
+   "trims": [
+    {
+     "name": "Design",
+     "price": 47295,
+     "highlights": [
+      "Up to 419 miles Combined Range (Fuel & Battery)",
+      "Up to 55 miles (WLTP) Pure Electric Driving Range",
+      "UK's Fastest Accelerating PHEV Pick-up Truck - 0-62 mph in 5.7 seconds",
+      "High-quality Vegan Leather Interior with Heated & Ventilated Front Seats",
+      "360◦ Camera with Front & Rear Parking Sensors",
+      "15.6” Infotainment Touchscreen & 10.25\" Driver's Display",
+      "Android Auto & Apple Carplay as Standard"
+     ],
+     "colors": [
+      {
+       "name": "Obsidian Black",
+       "premium": 1100,
+       "swatch": "/cars/shark/sw-ext-obsidianblack.webp",
+       "views": [
+        "/cars/shark/ext-obsidianblack-01.webp",
+        "/cars/shark/ext-obsidianblack-02.webp",
+        "/cars/shark/ext-obsidianblack-03.webp",
+        "/cars/shark/ext-obsidianblack-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#161a20"
+      },
+      {
+       "name": "Polar White",
+       "premium": 0,
+       "swatch": "/cars/shark/sw-ext-polarwhite.webp",
+       "views": [
+        "/cars/shark/ext-polarwhite-01.webp",
+        "/cars/shark/ext-polarwhite-02.webp",
+        "/cars/shark/ext-polarwhite-03.webp",
+        "/cars/shark/ext-polarwhite-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#bdc3c7"
+      },
+      {
+       "name": "Atlantis Blue",
+       "premium": 1100,
+       "swatch": "/cars/shark/sw-ext-atlantisblue.webp",
+       "views": [
+        "/cars/shark/ext-atlantisblue-01.webp",
+        "/cars/shark/ext-atlantisblue-02.webp",
+        "/cars/shark/ext-atlantisblue-03.webp",
+        "/cars/shark/ext-atlantisblue-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#1e3854"
+      },
+      {
+       "name": "Grey Green",
+       "premium": 1100,
+       "swatch": "/cars/shark/sw-ext-greygreen.webp",
+       "views": [
+        "/cars/shark/ext-greygreen-01.webp",
+        "/cars/shark/ext-greygreen-02.webp",
+        "/cars/shark/ext-greygreen-03.webp",
+        "/cars/shark/ext-greygreen-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#a09f98"
+      },
+      {
+       "name": "Sunrise Orange",
+       "premium": 1100,
+       "swatch": "/cars/shark/sw-ext-sunriseorange.webp",
+       "views": [
+        "/cars/shark/ext-sunriseorange-01.webp",
+        "/cars/shark/ext-sunriseorange-02.webp",
+        "/cars/shark/ext-sunriseorange-03.webp",
+        "/cars/shark/ext-sunriseorange-04.webp"
+       ],
+       "labels": [
+        "Front ¾",
+        "Front",
+        "Rear",
+        "Side"
+       ],
+       "hex": "#e63929"
+      }
+     ],
+     "interiors": [
+      {
+       "name": "Black",
+       "swatch": null,
+       "shots": [
+        "/cars/shark/int-black-01.webp",
+        "/cars/shark/int-black-02.webp",
+        "/cars/shark/int-black-03.webp",
+        "/cars/shark/int-black-04.webp"
+       ]
+      }
+     ]
+    }
+   ],
+   "stats": [
+    {
+     "value": "5.7",
+     "unit": "s",
+     "label": "0-62mph",
+     "prefix": ""
+    },
+    {
+     "value": "55",
+     "unit": "miles",
+     "label": "Pure Electric Range (WLTP)",
+     "prefix": "Up to"
+    },
+    {
+     "value": "80",
+     "unit": "mpg",
+     "label": "WLTP Fuel Consumption Weighted Combined",
+     "prefix": "Up to"
+    }
+   ],
+   "story": {
+    "performance": {
+     "title": "Cutting-edge technology with wild performance",
+     "text": "Designed under the leadership of BYD Global Design Director Wolfgang Egger, inspired by the agility and oceanic dominance of SHARK."
+    },
+    "interior": {
+     "title": "A more personalized, practical, and intelligent cabin",
+     "text": "Created by BYD Interior Design Director Michele Jauch Paganetti, the interior blends outdoor-pursuits functionality with modern aesthetics and durability."
+    }
+   },
+   "details": [
+    {
+     "title": "A more personalized, practical, and intelligent cabin",
+     "text": "Created by BYD Interior Design Director Michele Jauch Paganetti, the interior blends outdoor-pursuits functionality with modern aesthetics and durability.",
+     "image": "/cars/shark/int-detail-interior-bc-1.webp"
+    },
+    {
+     "title": "Smartphone Connectivity",
+     "text": "Compatible with Apple CarPlay and Android Auto.",
+     "image": "/cars/shark/int-detail-interior-detail-1.webp"
+    },
+    {
+     "title": "540° Ultra-Wide Transparent View System",
+     "text": "Combines a 360° panoramic camera with a 180° underbody view, delivering a comprehensive 540° perspective. This helps drivers detect obstacles and choose safer paths, especially over challenging terrain.",
+     "image": "/cars/shark/int-detail-interior-detail-2.webp"
+    },
+    {
+     "title": "Wireless Smartphone Charging",
+     "text": "Experience 50W wireless charging, integrated into the centre console for easy smartphone top-ups on the go.",
+     "image": "/cars/shark/int-detail-interior-detail-3.webp"
+    },
+    {
+     "title": "12-inch W-HUD Head-Up Display",
+     "text": "Projects key driving information onto the windshield, seamlessly integrating vehicle speed, navigation and ADAS functions—enhancing both comfort and driving safety.",
+     "image": "/cars/shark/int-detail-interior-detail-4.webp"
+    }
+   ]
+  }
+ ]
+}

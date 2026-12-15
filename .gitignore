@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+.claude/
+# reference posters used for the design brief (third-party images, not part of the site)
+photo_*.jpg
+# temporary downloads from scripts/films.py
+*.src.mp4

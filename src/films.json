@@ -1,0 +1,376 @@
+{
+ "ti-7": {
+  "byd": [
+   {
+    "src": "/films/ti-7/byd-1-overview.mp4",
+    "poster": "/films/ti-7/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "",
+    "width": 1600,
+    "height": 666,
+    "duration": 7.9,
+    "by": "byd"
+   }
+  ]
+ },
+ "dolphin-surf": {
+  "byd": [
+   {
+    "src": "/films/dolphin-surf/byd-1-overview.mp4",
+    "poster": "/films/dolphin-surf/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD DOLPHIN SURF",
+    "width": 1600,
+    "height": 450,
+    "duration": 12.1,
+    "by": "byd"
+   },
+   {
+    "src": "/films/dolphin-surf/byd-2-performance.mp4",
+    "poster": "/films/dolphin-surf/byd-2-performance.webp",
+    "label": "Performance",
+    "title": "The compact electric car that’s built for the big city",
+    "width": 1600,
+    "height": 900,
+    "duration": 6.0,
+    "by": "byd"
+   },
+   {
+    "src": "/films/dolphin-surf/byd-3-interior.mp4",
+    "poster": "/films/dolphin-surf/byd-3-interior.webp",
+    "label": "Interior",
+    "title": "All the tech you’d expect from a BYD",
+    "width": 1600,
+    "height": 900,
+    "duration": 6.0,
+    "by": "byd"
+   }
+  ]
+ },
+ "dolphin-g-dm-i": {
+  "byd": []
+ },
+ "dolphin": {
+  "byd": [
+   {
+    "src": "/films/dolphin/byd-1-overview.mp4",
+    "poster": "/films/dolphin/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD DOLPHIN",
+    "width": 1600,
+    "height": 450,
+    "duration": 8.8,
+    "by": "byd"
+   }
+  ]
+ },
+ "atto-2": {
+  "byd": [
+   {
+    "src": "/films/atto-2/byd-1-overview.mp4",
+    "poster": "/films/atto-2/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD ATTO 2",
+    "width": 1600,
+    "height": 900,
+    "duration": 7.2,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-2/byd-2-exterior.mp4",
+    "poster": "/films/atto-2/byd-2-exterior.webp",
+    "label": "Exterior",
+    "title": "Compact Electric SUV",
+    "width": 1600,
+    "height": 900,
+    "duration": 10.0,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-2/byd-3-interior.mp4",
+    "poster": "/films/atto-2/byd-3-interior.webp",
+    "label": "Interior",
+    "title": "Interior",
+    "width": 1600,
+    "height": 900,
+    "duration": 7.3,
+    "by": "byd"
+   }
+  ]
+ },
+ "atto-2-dm-i": {
+  "byd": [
+   {
+    "src": "/films/atto-2-dm-i/byd-1-overview.mp4",
+    "poster": "/films/atto-2-dm-i/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD ATTO 2 DM-i",
+    "width": 1280,
+    "height": 360,
+    "duration": 18.8,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-2-dm-i/byd-2-performance.mp4",
+    "poster": "/films/atto-2-dm-i/byd-2-performance.webp",
+    "label": "Performance",
+    "title": "It’s NOT A CAR, It’s a BYD ATTO 2 DM-i.",
+    "width": 1600,
+    "height": 900,
+    "duration": 8.7,
+    "by": "byd"
+   }
+  ]
+ },
+ "atto-3-evo": {
+  "byd": [
+   {
+    "src": "/films/atto-3-evo/byd-1-overview.mp4",
+    "poster": "/films/atto-3-evo/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD ATTO 3 EVO",
+    "width": 1600,
+    "height": 800,
+    "duration": 9.7,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-3-evo/byd-2-exterior.mp4",
+    "poster": "/films/atto-3-evo/byd-2-exterior.webp",
+    "label": "Exterior",
+    "title": "",
+    "width": 1600,
+    "height": 900,
+    "duration": 10.1,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-3-evo/byd-3-interior.mp4",
+    "poster": "/films/atto-3-evo/byd-3-interior.webp",
+    "label": "Interior",
+    "title": "Ready to play",
+    "width": 1600,
+    "height": 900,
+    "duration": 5.2,
+    "by": "byd"
+   },
+   {
+    "src": "/films/atto-3-evo/byd-4-performance.mp4",
+    "poster": "/films/atto-3-evo/byd-4-performance.webp",
+    "label": "Performance",
+    "title": "Prepare to be impressed",
+    "width": 1600,
+    "height": 900,
+    "duration": 8.5,
+    "by": "byd"
+   }
+  ]
+ },
+ "seal": {
+  "byd": [
+   {
+    "src": "/films/seal/byd-1-technology.mp4",
+    "poster": "/films/seal/byd-1-technology.webp",
+    "label": "Technology",
+    "title": "",
+    "width": 1600,
+    "height": 900,
+    "duration": 4.7,
+    "by": "byd"
+   }
+  ]
+ },
+ "seal-6-dm-i": {
+  "byd": []
+ },
+ "seal-6-dm-i-touring": {
+  "byd": [
+   {
+    "src": "/films/seal-6-dm-i-touring/byd-1-overview.mp4",
+    "poster": "/films/seal-6-dm-i-touring/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD SEAL 6 DM-i TOURING",
+    "width": 1600,
+    "height": 450,
+    "duration": 9.6,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-6-dm-i-touring/byd-2-exterior.mp4",
+    "poster": "/films/seal-6-dm-i-touring/byd-2-exterior.webp",
+    "label": "Exterior",
+    "title": "Ocean-inspired design",
+    "width": 1600,
+    "height": 900,
+    "duration": 8.9,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-6-dm-i-touring/byd-3-interior.mp4",
+    "poster": "/films/seal-6-dm-i-touring/byd-3-interior.webp",
+    "label": "Interior",
+    "title": "Spacious, comfortable cabin",
+    "width": 1600,
+    "height": 900,
+    "duration": 5.6,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-6-dm-i-touring/byd-4-technology.mp4",
+    "poster": "/films/seal-6-dm-i-touring/byd-4-technology.webp",
+    "label": "Technology",
+    "title": "Fast, convenient hybrid charging",
+    "width": 1600,
+    "height": 900,
+    "duration": 7.0,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-6-dm-i-touring/byd-5-charging.mp4",
+    "poster": "/films/seal-6-dm-i-touring/byd-5-charging.webp",
+    "label": "Charging",
+    "title": "CHARGE",
+    "width": 1600,
+    "height": 900,
+    "duration": 6.0,
+    "by": "byd"
+   }
+  ]
+ },
+ "seal-u-dm-i": {
+  "byd": [
+   {
+    "src": "/films/seal-u-dm-i/byd-1-overview.mp4",
+    "poster": "/films/seal-u-dm-i/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD SEAL U DM-i",
+    "width": 1440,
+    "height": 406,
+    "duration": 7.8,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-u-dm-i/byd-2-technology.mp4",
+    "poster": "/films/seal-u-dm-i/byd-2-technology.webp",
+    "label": "Technology",
+    "title": "Innovative Plug-In Hybrid Technology",
+    "width": 1600,
+    "height": 900,
+    "duration": 7.0,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-u-dm-i/byd-3-performance.mp4",
+    "poster": "/films/seal-u-dm-i/byd-3-performance.webp",
+    "label": "Performance",
+    "title": "An eco-friendly, efficient and exhilerating driving experience",
+    "width": 1600,
+    "height": 900,
+    "duration": 5.1,
+    "by": "byd"
+   },
+   {
+    "src": "/films/seal-u-dm-i/byd-4-overview.mp4",
+    "poster": "/films/seal-u-dm-i/byd-4-overview.webp",
+    "label": "Overview",
+    "title": "BYD SEAL U DM-i",
+    "width": 1600,
+    "height": 450,
+    "duration": 21.0,
+    "by": "byd"
+   }
+  ]
+ },
+ "sealion-5-dm-i": {
+  "byd": [
+   {
+    "src": "/films/sealion-5-dm-i/byd-1-overview.mp4",
+    "poster": "/films/sealion-5-dm-i/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD SEALION 5 DM-i",
+    "width": 1600,
+    "height": 800,
+    "duration": 8.8,
+    "by": "byd"
+   },
+   {
+    "src": "/films/sealion-5-dm-i/byd-2-interior.mp4",
+    "poster": "/films/sealion-5-dm-i/byd-2-interior.webp",
+    "label": "Interior",
+    "title": "Space to enjoy comfort",
+    "width": 1600,
+    "height": 900,
+    "duration": 9.9,
+    "by": "byd"
+   },
+   {
+    "src": "/films/sealion-5-dm-i/byd-3-performance.mp4",
+    "poster": "/films/sealion-5-dm-i/byd-3-performance.webp",
+    "label": "Performance",
+    "title": "",
+    "width": 1600,
+    "height": 900,
+    "duration": 7.8,
+    "by": "byd"
+   }
+  ]
+ },
+ "sealion-7": {
+  "byd": [
+   {
+    "src": "/films/sealion-7/byd-1-overview.mp4",
+    "poster": "/films/sealion-7/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD SEALION 7",
+    "width": 1280,
+    "height": 360,
+    "duration": 24.3,
+    "by": "byd"
+   },
+   {
+    "src": "/films/sealion-7/byd-2-exterior.mp4",
+    "poster": "/films/sealion-7/byd-2-exterior.webp",
+    "label": "Exterior",
+    "title": "Ocean aesthetics with a dynamic edge",
+    "width": 1280,
+    "height": 720,
+    "duration": 7.2,
+    "by": "byd"
+   },
+   {
+    "src": "/films/sealion-7/byd-3-interior.mp4",
+    "poster": "/films/sealion-7/byd-3-interior.webp",
+    "label": "Interior",
+    "title": "Reinventing the senses with a new level of aspiration",
+    "width": 1280,
+    "height": 720,
+    "duration": 6.9,
+    "by": "byd"
+   },
+   {
+    "src": "/films/sealion-7/byd-4-performance.mp4",
+    "poster": "/films/sealion-7/byd-4-performance.webp",
+    "label": "Performance",
+    "title": "Drive with purpose",
+    "width": 1600,
+    "height": 900,
+    "duration": 8.6,
+    "by": "byd"
+   }
+  ]
+ },
+ "shark": {
+  "byd": [
+   {
+    "src": "/films/shark/byd-1-overview.mp4",
+    "poster": "/films/shark/byd-1-overview.webp",
+    "label": "Overview",
+    "title": "BYD SHARK",
+    "width": 1600,
+    "height": 900,
+    "duration": 9.1,
+    "by": "byd"
+   }
+  ]
+ }
+}
