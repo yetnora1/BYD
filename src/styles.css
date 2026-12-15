@@ -158,6 +158,7 @@ dialog.order::backdrop { background: rgba(10, 16, 20, 0.55); backdrop-filter: bl
 .order-result p { margin: 0; color: var(--ink-soft); max-width: 52ch; }
 .order-tick { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #e3f3ea; color: var(--ev); }
 .order-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.order-debug { margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: #f3f4f5; font: 12px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; }
 .order-secondary { display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; background: #eef0f1; color: var(--ink); font-weight: 600; text-decoration: none; }
 @media (max-width: 760px) {
   dialog.order { width: 100%; max-width: none; max-height: 94dvh; margin: auto 0 0; border-radius: 22px 22px 0 0; }

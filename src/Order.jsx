@@ -16,15 +16,20 @@ async function post(url, body) {
   if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || `HTTP ${res.status}`);
 }
 
+// Returns a log of every attempt; open the site with ?debug to see it on the confirmation screen.
 async function deliver(details, subject, replyto) {
   const routes = [];
-  if (WEB3FORMS_KEY) routes.push(() => post('https://api.web3forms.com/submit', { access_key: WEB3FORMS_KEY, subject, from_name: 'BYD Showroom orders', replyto, botcheck: false, ...details }));
-  routes.push(() => post(FORMSUBMIT, { ...details, _subject: subject, _template: 'table', _replyto: replyto, _honey: '' }));
-  for (const send of routes) {
-    try { await send(); return; } catch { /* try the next service */ }
+  if (WEB3FORMS_KEY) routes.push(['Web3Forms', () => post('https://api.web3forms.com/submit', { access_key: WEB3FORMS_KEY, subject, from_name: 'BYD Showroom orders', replyto, botcheck: false, ...details })]);
+  routes.push(['FormSubmit', () => post(FORMSUBMIT, { ...details, _subject: subject, _template: 'table', _replyto: replyto, _honey: '' })]);
+  const log = [];
+  for (const [name, send] of routes) {
+    try { await send(); log.push(`${name}: accepted`); return log; } catch (e) { log.push(`${name}: ${e.message}`); }
   }
-  throw new Error('No delivery service accepted the order');
+  const err = new Error('No delivery service accepted the order');
+  err.log = log;
+  throw err;
 }
+const DEBUG = typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug');
 const CONTACTS = ['phone', 'whatsapp', 'telegram', 'email'];
 const PAYMENTS = ['cash', 'transfer', 'finance'];
 const EMPTY = { name: '', phone: '', email: '', city: '', contact: 'phone', payment: 'cash', notes: '', consent: false, website: '' };
@@ -53,6 +58,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
   const [errors, setErrors] = useState({});
   const [state, setState] = useState('form'); // form | sending | sent | failed
   const [ref, setRef] = useState('');
+  const [log, setLog] = useState([]);
 
   useEffect(() => {
     const d = dialog.current;
@@ -101,10 +107,11 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
     setRef(id);
     setState('sending');
     try {
-      await deliver(order(id), `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, fields.email.trim() || undefined);
+      setLog(await deliver(order(id), `Order request ${id}: BYD ${model.name} ${trim.name}, ${color.name}`, fields.email.trim() || undefined));
       setState('sent');
       setFields(EMPTY);
-    } catch {
+    } catch (e) {
+      setLog(e.log ?? [e.message]);
       setState('failed');
     }
   };
@@ -137,6 +144,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
               <h2 id="order-title">{o.successTitle}</h2>
               <p>{o.success(ref)}</p>
               <button type="button" className="order-submit" onClick={onClose}>{o.done}</button>
+              {DEBUG && <pre className="order-debug">{log.join('\n')}</pre>}
             </div>
           ) : state === 'failed' ? (
             <div className="order-result" role="alert">
@@ -146,6 +154,7 @@ export default function Order({ open, onClose, model, trim, color, interior, tot
                 <button type="button" className="order-submit" onClick={() => setState('form')}>{o.retry}</button>
                 <a className="order-secondary" href={mailto(ref)}>{o.emailInstead}</a>
               </div>
+              {DEBUG && <pre className="order-debug">{log.join('\n')}</pre>}
             </div>
           ) : (
             <form ref={form} noValidate onSubmit={submit}>
