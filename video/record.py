@@ -71,7 +71,9 @@ class Recorder:
         OUT.mkdir(parents=True, exist_ok=True)
         out = OUT / f"{self.name}.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(self.dir / "list.txt"),
-                        "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-movflags", "+faststart", str(out)], check=True)
+                        "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "slow", "-crf", "14",
+                        "-bf", "0", "-g", "30",  # no B-frames, a keyframe each second: Remotion seeks these reliably
+                        "-movflags", "+faststart", str(out)], check=True)
         span = self.frames[-1][1] - self.frames[0][1]
         print(f"{self.name}: {len(self.frames)} frames over {span:.1f}s ({len(self.frames) / max(span, 0.1):.0f} fps captured) -> {out.name}")
         shutil.rmtree(self.dir, ignore_errors=True)
